@@ -48,6 +48,8 @@ export const petPackages = [
 export const petStartingPrice = petPackages[0].prices[0];
 const petPrayerFee = 600;
 
+export const funeralStartingPrices = { directCremation: 'RM3,800', standard: 'RM9,800' };
+
 export const services: Service[] = [
   {
     slug: 'funeral-planning',
@@ -77,7 +79,7 @@ export const services: Service[] = [
           '守灵可以在殡仪馆、多用途礼堂、住宅区的公共礼堂、自己家里（有地房屋），或者宗教场所办。',
         ] },
         { h: '配套和费用', p: [
-          '祥鹤有经济、实惠和量身定做的配套，价格透明。直接火化配套 RM3,800 起，标准配套 RM9,800 起。',
+          `祥鹤有经济、实惠和量身定做的配套，价格透明。直接火化配套 ${funeralStartingPrices.directCremation} 起，标准配套 ${funeralStartingPrices.standard} 起。`,
           '最后的费用看几样：办几天、灵堂在哪里、选什么棺木、做什么仪式。先 WhatsApp 我们讲一下家里的情况，我们把每一项列出来给你看，你看清楚了再决定。',
         ] },
         { h: '棺木', p: [
@@ -111,7 +113,7 @@ export const services: Service[] = [
           'A wake can be held at a funeral parlour, a multi-purpose hall, a community hall, a landed home or a place of worship.',
         ] },
         { h: 'Packages and cost', p: [
-          'We offer economical, affordable and customised packages with transparent pricing. Direct cremation packages start from RM3,800 and standard packages from RM9,800.',
+          `We offer economical, affordable and customised packages with transparent pricing. Direct cremation packages start from ${funeralStartingPrices.directCremation} and standard packages from ${funeralStartingPrices.standard}.`,
           'The final cost depends on the number of days, the venue, the casket and the rites. WhatsApp us and we will list every item before you decide.',
         ] },
         { h: 'Caskets', p: [
@@ -131,14 +133,14 @@ export const services: Service[] = [
       zh: [
         ['半夜家里有人走了，可以马上打来吗？', '可以。祥鹤 24 小时都有人接电话，任何时间打来或 WhatsApp 都可以。'],
         ['家人在家里过世，要怎么办？', '先打我们的 24 小时热线 +60 16-777 3883，我们安排医生过来。医生确认后，我们协助你到警局拿死亡证明，再安排接送遗体和告别的场地。'],
-        ['配套大概多少钱？', '直接火化配套 RM3,800 起，标准配套 RM9,800 起。最后的费用看天数、地点、棺木和仪式，我们会先列清楚给你看。'],
+        ['配套大概多少钱？', `直接火化配套 ${funeralStartingPrices.directCremation} 起，标准配套 ${funeralStartingPrices.standard} 起。最后的费用看天数、地点、棺木和仪式，我们会先列清楚给你看。`],
         ['家里每个人拜的不一样，怎么办？', '这种情况很常见。我们会先跟家里人一起商量，照长辈的意思，把大家都顾到。'],
         ['费用会不会越加越多？', '我们会先把每一项列给你看。要加什么，会先跟你讲清楚，你同意了才加。'],
       ],
       en: [
         ['Can I call in the middle of the night?', 'Yes. Someone at Seong Hoe answers 24 hours a day, by phone or WhatsApp.'],
         ['What should I do if my loved one passed away at home?', 'Call our 24-hour line at +60 16-777 3883 and we will arrange a doctor. Once the death is certified, we help you obtain the death certificate from the police station, then arrange the transfer and the venue for the farewell.'],
-        ['How much does a package cost?', 'Direct cremation packages start from RM3,800 and standard packages from RM9,800. The final cost depends on days, venue, casket and rites, and we list every item first.'],
+        ['How much does a package cost?', `Direct cremation packages start from ${funeralStartingPrices.directCremation} and standard packages from ${funeralStartingPrices.standard}. The final cost depends on days, venue, casket and rites, and we list every item first.`],
         ['Our family members follow different religions. What should we do?', 'This is common. We talk it through with the whole family first and follow your elders’ wishes.'],
         ['Will the cost keep going up?', 'We list every item first. Anything extra is explained and only added with your agreement.'],
       ],
