@@ -2,30 +2,139 @@
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import PageHead from '../components/PageHead.astro';
-import { type Lang } from '../data/site';
-import { services, serviceIcon } from '../data/services';
+import { branches, pet, waLink, type Lang } from '../data/site';
+import { funeralStartingPrices, petStartingPrice, services, serviceIcon } from '../data/services';
 import { tr, pfx, altPath } from '../lib';
 const { lang } = Astro.props as { lang: Lang };
 const t = tr(lang); const pre = pfx(lang);
 const Y = new Date().getFullYear();
+const hq = branches[0];
+const servicePath = `${pre}/services/`;
+const site = Astro.site!;
+const pageUrl = new URL(servicePath, site).href;
+const title = t(`殡仪服务项目 ${Y}｜丧礼、法事、火化、土葬一条龙，24 小时｜祥鹤殡仪`, `Funeral Services ${Y} | Planning, Rites, Cremation, Burial, 24/7 | Seong Hoe`);
+const description = t(
+  '祥鹤殡仪服务有限公司是一家位于峇株巴辖的 24 小时殡仪服务公司，服务项目有丧礼策划、各式法事、火化、土葬、捐棺助葬守护和宠物殡葬，新山、新文龙也有分店。',
+  'Seong Hoe Funeral Service is based in Batu Pahat, Johor, offering 24-hour funeral planning, rites, cremation, burial, casket sponsorship and pet funerals, with branches in Johor Bahru and Senggarang.',
+);
+const collectionSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  '@id': `${pageUrl}#page`,
+  url: pageUrl,
+  name: title,
+  description,
+  inLanguage: lang === 'zh' ? 'zh-Hans-MY' : 'en-MY',
+  publisher: { '@id': new URL('/#org', site).href },
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: services.map((service, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: service.title[lang],
+      url: new URL(`${servicePath}${service.slug}/`, site).href,
+    })),
+  },
+};
+const answers = [
+  {
+    question: t('殡葬一条龙包括什么？', 'What does a full funeral service include?'),
+    answer: t(
+      '祥鹤可安排遗体接送、净身穿衣、灵堂布置、宗教仪式、出殡，以及火化或土葬。家属可以按需要选择服务，确认项目和费用后再安排。',
+      'Seong Hoe can arrange the transfer and preparation of your loved one, the wake, religious rites, the funeral procession, and cremation or burial. Your family can choose the services you need and review the costs before confirming.',
+    ),
+    href: `${servicePath}funeral-planning/`,
+    label: t('看丧礼安排流程', 'See the funeral planning process'),
+  },
+  {
+    question: t('火化和丧礼配套多少钱？', 'How much do cremation and funeral packages cost?'),
+    answer: t(
+      `直接火化配套 ${funeralStartingPrices.directCremation} 起，标准丧礼配套 ${funeralStartingPrices.standard} 起。实际费用视守灵天数、地点、棺木和仪式而定，家属可先索取逐项报价。`,
+      `Direct cremation packages start from ${funeralStartingPrices.directCremation} and standard funeral packages from ${funeralStartingPrices.standard}. The final price depends on the length and venue of the wake, the casket and the rites. Ask for an itemised quote before deciding.`,
+    ),
+    href: `${servicePath}funeral-planning/`,
+    label: t('看丧礼配套与费用', 'See funeral packages and prices'),
+  },
+  {
+    question: t('可以按家里的宗教和习俗办吗？', 'Can the funeral follow our family’s faith and customs?'),
+    answer: t(
+      '可以。祥鹤可安排佛教、道教、基督教及天主教丧礼，并配合家属的宗教与习俗安排仪式。',
+      'Yes. Seong Hoe arranges Buddhist, Taoist, Christian and Catholic funerals. Tell us which faith and customs your family wishes to observe so we can plan the rites with you.',
+    ),
+    href: `${servicePath}funeral-rites/`,
+    label: t('看各式丧礼与法事', 'See funeral rites by faith'),
+  },
+  {
+    question: t('峇株巴辖、新山和新文龙都能安排吗？', 'Do you serve Batu Pahat, Johor Bahru and Senggarang?'),
+    answer: t(
+      '祥鹤在峇株巴辖有总店，在新山和新文龙有分店。请先告知家属所在地点，我们会协助确认由哪间分店接洽。',
+      'Seong Hoe has its headquarters in Batu Pahat and branches in Johor Bahru and Senggarang. Let us know your location so we can confirm which branch can help.',
+    ),
+    href: `${pre}/branches/`,
+    label: t('查看分店和电话', 'Find a branch and its phone number'),
+  },
+  {
+    question: t('火化后可以怎样安置骨灰？', 'What can we do with the ashes after cremation?'),
+    answer: t(
+      '火化后可安排捡骨。家属可选择将骨灰安放在骨灰塔或墓园，也可以询问海葬安排。祥鹤可协助说明各项选择及费用。',
+      'After cremation, Seong Hoe can assist with collecting the remains and explain the options and costs for a columbarium, cemetery placement or scattering at sea.',
+    ),
+    href: `${servicePath}cremation/`,
+    label: t('看火化与骨灰安置', 'See cremation and ash placement'),
+  },
+  {
+    question: t('峇株巴辖可以安排宠物火化吗？', 'Do you offer pet cremation in Batu Pahat?'),
+    answer: t(
+      `可以。峇株巴辖总店的怀宠阁提供猫、狗和兔子的单炉火化，配套 RM${petStartingPrice} 起，按体重及配套报价。宠物专线是 ${pet.phoneDisplay}。`,
+      `Yes. The pet service at Batu Pahat HQ offers individual cremation for cats, dogs and rabbits. Packages start from RM${petStartingPrice}, depending on your pet’s weight and the package. Call the dedicated pet line at ${pet.phoneDisplay}.`,
+    ),
+    href: `${servicePath}pet-funeral/`,
+    label: t('看宠物火化配套与接送', 'See pet cremation packages and pickup'),
+  },
+];
 const checklist = lang === 'zh'
   ? ['24 小时接遗体', '遗体清洁、穿衣、化妆', '灵堂布置', '司仪与礼生', '佛教、道教、基督教、天主教丧礼', '各式法事', '纸扎', '出殡乐队', '白狮致哀', '灵车与出殡车队', '帐篷、巴士', '鲜花布置', '寿衣', '遗体防腐', '遗体跨国运送（运返外国或从外国运回）', '火化与捡骨', '土葬与墓地安排', '骨灰塔、墓地安排（也可海葬）', '长生店：寿板、棺木展示厅', '捐棺助葬守护', '宠物殡葬（峇株巴辖）']
   : ['24-hour collection of the deceased', 'Cleansing, dressing and make-up', 'Memorial altar set-up', 'MC and ritual attendants', 'Buddhist, Taoist, Christian and Catholic funerals', 'Funeral rites', 'Paper offerings', 'Procession band', 'White lion tribute', 'Hearse and funeral cortege', 'Tents and buses', 'Floral arrangements', 'Burial garments', 'Embalming', 'International repatriation of remains (to or from overseas)', 'Cremation and bone collection', 'Burial and cemetery plots', 'Columbarium and cemetery arrangements (sea burial also available)', 'Casket shop and showroom', 'Casket sponsorship', 'Pet funerals (Batu Pahat)'];
 ---
-<Base lang={lang} active="services" alt={altPath(lang, '/services/')}
-  title={t(`殡仪服务项目 ${Y}｜丧礼、法事、火化、土葬一条龙，24 小时｜祥鹤殡仪`, `Funeral Services ${Y} | Planning, Rites, Cremation, Burial, 24/7 | Seong Hoe`)}
-  description={t('祥鹤殡仪服务有限公司是一家位于峇株巴辖的 24 小时殡仪服务公司，服务项目有丧礼策划、各式法事、火化、土葬、捐棺助葬守护和宠物殡葬，新山、新文龙也有分店。', 'Seong Hoe Funeral Service is based in Batu Pahat, Johor, offering 24-hour funeral planning, rites, cremation, burial, casket sponsorship and pet funerals, with branches in Johor Bahru and Senggarang.')}>
-  <PageHead crumbs={[{ href: `${pre}/`, label: t('首页', 'Home') }, { href: `${pre}/services/`, label: t('服务', 'Services') }]}
-    title={t('服务项目，', 'Our services,')} grey={t('照家里的习惯安排。', 'arranged around your family.')} />
+<Base lang={lang} active="services" alt={altPath(lang, '/services/')} title={title} description={description} schema={[collectionSchema]}>
+  <PageHead crumbs={[{ href: `${pre}/`, label: t('首页', 'Home') }, { href: servicePath, label: t('服务', 'Services') }]}
+    title={t('祥鹤殡仪服务，', 'Seong Hoe funeral services,')} grey={t('照家里的习惯安排。', 'arranged around your family.')} />
+  <section class="services-first" aria-labelledby="services-first-title">
+    <div class="wrap">
+      <h2 class="h3" id="services-first-title">{t('家人刚过世，第一步怎么办？', 'What should I do first after a loved one passes away?')}</h2>
+      <p class="body">{t(
+        `可拨打祥鹤 24 小时热线 ${hq.phoneDisplay}，告诉我们家人是在家中还是医院过世，以及所在地区。我们会先说明眼下要做什么，再按家属的需要安排接送和丧礼。`,
+        `Call Seong Hoe’s 24-hour line at ${hq.phoneDisplay}. Tell us whether your loved one passed away at home or in hospital and where you are. We’ll explain the next step and help arrange the transfer and funeral.`,
+      )}</p>
+      <div class="services-first__links">
+        <a class="btn btn--dark btn--sm" href={`tel:${hq.phone}`}>{t('拨打 24 小时热线', 'Call the 24-hour line')}<span class="disc"><Icon name="phone" /></span></a>
+        <a class="link" href={waLink(lang)}>{t('WhatsApp 咨询', 'Ask on WhatsApp')}<Icon name="arrow" /></a>
+      </div>
+    </div>
+  </section>
   <section class="section" style="padding-top:48px">
     <div class="wrap svc-rows">
       {services.map((s, i) => (
-        <a class="svc-row" href={`${pre}/services/${s.slug}/`} data-reveal style={`--d:${i % 3}`}>
+        <a class="svc-row" href={`${servicePath}${s.slug}/`} data-reveal style={`--d:${i % 3}`}>
           <span class="svc-row__icon"><Icon name={serviceIcon[s.slug]} /></span>
           <span><span class="svc-row__title">{s.title[lang]}</span><span class="svc-row__desc" style="display:block">{s.intro[lang]}</span></span>
           <span class="disc-arrow"><Icon name="arrow" /></span>
         </a>
       ))}
+    </div>
+  </section>
+  <section class="section" aria-labelledby="services-answers-title">
+    <div class="wrap">
+      <div class="section-head"><h2 class="h2" id="services-answers-title">{t('家属常问的殡仪服务问题', 'Common questions about our funeral services')}</h2></div>
+      <div class="service-answers">
+        {answers.map(({ question, answer, href, label }) => (
+          <article class="service-answer">
+            <h3 class="h3">{question}</h3>
+            <p class="body">{answer}</p>
+            <a class="link" href={href}>{label}<Icon name="arrow" /></a>
+          </article>
+        ))}
+      </div>
     </div>
   </section>
   <section class="section">
@@ -39,6 +148,14 @@ const checklist = lang === 'zh'
   </section>
 </Base>
 <style>
+  .services-first { padding-top: 24px; }
+  .services-first .body, .service-answer .body { margin-top: 8px; }
+  .services-first__links { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 22px; margin-top: 16px; }
+  .service-answers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 48px; }
+  .service-answer { border-top: 1px solid var(--line); padding-top: 16px; }
+  .service-answer .h3 { font-size: clamp(19px, 2vw, 25px); }
+  .service-answer .link { margin-top: 12px; }
+  @media (max-width: 640px) { .service-answers { grid-template-columns: 1fr; } }
   .svc-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 28px; }
   .svc-list li { display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.5; padding: 12px 0; border-bottom: 1px solid var(--line); }
   .svc-list li :global(svg) { flex: none; margin-top: 3px; color: var(--taupe-deep); }
