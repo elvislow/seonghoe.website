@@ -21,8 +21,13 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
 const others = areaPages[area].filter((p) => p.slug !== page.slug);
 const picked = area === 'batu-pahat' ? reviews.filter((r) => /[\u4e00-\u9fff]/.test(r) === (lang === 'zh')).slice(0, 2) : [];
 const imgAlt = `${L.h1.replace(/[，,]$/, '')}${lang === 'zh' ? '' : ' '}${L.grey.replace(/[。.]$/, '')}`;
+const isJohorBahru = area === 'johor-bahru';
+const whatsapp = page.service === 'pet-funeral' ? petWaLink(lang) : isJohorBahru ? waLink(lang, t(
+  `你好，我想联系祥鹤新山分店，询问${L.h1.replace(/[，,]$/, '')}。`,
+  `Hi, I’d like to contact the Seong Hoe Johor Bahru branch to ask about ${L.h1.replace(/[，,]$/, '').toLowerCase()}.`,
+)) : undefined;
 ---
-<Base lang={lang} waHref={page.service === 'pet-funeral' ? petWaLink(lang) : undefined} image={page.photo} active="branches" alt={altPath(lang, path)} title={L.showYear === false ? L.title : L.title.replace(/(｜| \| )/, ` ${Y}$1`)} description={(L.desc ?? L.intro).replace('{R}', googleRating.value)} schema={[serviceSchema, faqSchema]}>
+<Base lang={lang} waHref={whatsapp} phone={isJohorBahru ? hq.phone : undefined} image={page.photo} active="branches" alt={altPath(lang, path)} title={isJohorBahru || L.showYear === false ? L.title : L.title.replace(/(｜| \| )/, ` ${Y}$1`)} description={(L.desc ?? L.intro).replace('{R}', googleRating.value)} schema={[serviceSchema, faqSchema]}>
   <PageHead crumbs={[{ href: `${pre}/`, label: t('首页', 'Home') }, { href: `${pre}/branches/${area}/`, label: areaName }, { href: `${pre}${path}`, label: L.h1.replace(/[，,]$/, '') }]}
     title={L.h1} grey={L.grey} lead={L.intro} />
   <section class="section" style="padding-top:40px">
@@ -71,7 +76,7 @@ const imgAlt = `${L.h1.replace(/[，,]$/, '')}${lang === 'zh' ? '' : ' '}${L.gre
           <li><span>{t('营业时间', 'Hours')}</span>{t('24 小时', 'Open 24 hours')}</li>
           <li><span>{t('地址', 'Address')}</span><span style="color:inherit;text-align:right">{hq.street}, {hq.postalCode} {hq.locality}</span></li>
         </ul>
-        <a class="btn btn--light" href={page.service === 'pet-funeral' ? petWaLink(lang) : waLink(lang)}>{t('WhatsApp 咨询', 'WhatsApp us')}<span class="disc"><Icon name="chat" /></span></a>
+        <a class="btn btn--light" href={whatsapp ?? waLink(lang)}>{t('WhatsApp 咨询', 'WhatsApp us')}<span class="disc"><Icon name="chat" /></span></a>
         <a class="btn btn--light" href={`tel:${page.service === 'pet-funeral' ? pet.phone : hq.phone}`}>{t('打电话', 'Call')}<span class="disc"><Icon name="phone" /></span></a>
         <a class="btn btn--light" href={hq.mapsUrl}>{t('Google 地图导航', 'Directions')}<span class="disc"><Icon name="nav" /></span></a>
       </aside>

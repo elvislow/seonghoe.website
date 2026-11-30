@@ -10,6 +10,7 @@ const t = tr(lang); const pre = pfx(lang);
 const Y = new Date().getFullYear();
 const hq = branches[0];
 const servicePath = `${pre}/services/`;
+const johorBahruPath = `${pre}/branches/johor-bahru/`;
 const site = Astro.site!;
 const pageUrl = new URL(servicePath, site).href;
 const title = t(`殡仪服务项目 ${Y}｜丧礼、法事、火化、土葬一条龙，24 小时｜祥鹤殡仪`, `Funeral Services ${Y} | Planning, Rites, Cremation, Burial, 24/7 | Seong Hoe`);
@@ -109,6 +110,7 @@ const checklist = lang === 'zh'
       <div class="services-first__links">
         <a class="btn btn--dark btn--sm" href={`tel:${hq.phone}`}>{t('拨打 24 小时热线', 'Call the 24-hour line')}<span class="disc"><Icon name="phone" /></span></a>
         <a class="link" href={waLink(lang)}>{t('WhatsApp 咨询', 'Ask on WhatsApp')}<Icon name="arrow" /></a>
+        <a class="link" href={johorBahruPath}>{t('新山殡仪服务与专线', 'Johor Bahru funeral services and branch hotline')}<Icon name="arrow" /></a>
       </div>
     </div>
   </section>

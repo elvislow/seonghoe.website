@@ -106,7 +106,7 @@ const footExtra = [
         {nav.map((n, i) => <a href={n.href} style={`--i:${i}`}>{n.label}<span class="disc-arrow"><Icon name="arrow" /></span></a>)}
       </nav>
       <div class="menu__foot">
-        <a class="btn btn--primary" href={waLink(lang)}>WhatsApp {brand.whatsappDisplay}<span class="disc"><Icon name="arrow" /></span></a>
+        <a class="btn btn--primary" href={wa}>{waHref ? t('WhatsApp 咨询', 'WhatsApp us') : `WhatsApp ${brand.whatsappDisplay}`}<span class="disc"><Icon name="arrow" /></span></a>
         {alt && <a class="btn btn--ghost" href={alt}>{lang === 'zh' ? 'English' : '中文'}<span class="disc"><Icon name="arrow" /></span></a>}
       </div>
     </div>
