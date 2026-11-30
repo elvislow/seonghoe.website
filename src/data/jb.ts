@@ -11,7 +11,7 @@ export const jbPages: AreaPage[] = [
     photo: '/img/work-cortege.webp',
     service: 'cremation',
     zh: {
-      title: '新山火化服务｜24 小时：出殡、火化、捡骨｜祥鹤殡仪新山分店',
+      title: '新山火化服务｜24 小时安排火葬、捡骨｜祥鹤殡仪',
       desc: '祥鹤殡仪新山分店是一家位于新山的 24 小时殡仪服务分店，在依斯干达公主城 SILC。守灵、出殡、火化、捡骨到安置骨灰，一条龙安排，费用先讲清楚。电话 013-288 3883。',
       h1: '新山火化服务，',
       grey: '出殡到骨灰都安排好。',
@@ -19,7 +19,7 @@ export const jbPages: AreaPage[] = [
       sections: [
         { h: '在新山火化，一般这样走', steps: [
           ['先打电话', '人在医院、家里或疗养院走了，打新山分店专线，我们派人和车过去。'],
-          ['选灵堂', '新山可以在中华公会绵裕亭殡仪馆、振林山的殡仪馆，或者有地房屋的家里守灵。'],
+          ['选灵堂', '家属可考虑中华公会绵裕亭殡仪馆、士古来一带的殡仪馆，或在合适的有地住宅设灵堂。'],
           ['出殡、火化', '守灵结束后出殡，送往火葬场。新山中华公会辖下的墓园设有火化服务，也有家属选择富贵山庄这类私人纪念园。'],
           ['捡骨、安置', '火化后陪家属捡骨，骨灰可以放骨灰楼、纪念园，或者照家里的意思。'],
         ] },
@@ -36,7 +36,7 @@ export const jbPages: AreaPage[] = [
       ],
     },
     en: {
-      title: 'Cremation in Johor Bahru | 24/7, Procession to Ashes | Seong Hoe JB',
+      title: 'Cremation Services in Johor Bahru | 24/7 | Seong Hoe',
       desc: 'Seong Hoe Johor Bahru Branch is a 24-hour funeral service branch based in Iskandar Puteri, Johor Bahru. We arrange the wake, procession, cremation, bone collection and ashes, with costs explained upfront. Call +60 13-288 3883.',
       h1: 'Cremation in Johor Bahru,',
       grey: 'from the wake to the ashes.',
@@ -44,7 +44,7 @@ export const jbPages: AreaPage[] = [
       sections: [
         { h: 'How a cremation works in Johor Bahru', steps: [
           ['Call us first', 'Whether at hospital, at home or in a care home, call our JB line and we will send our team and vehicle.'],
-          ['Choose a wake venue', 'Options include the Tiong Hua Memorial Park funeral parlour (绵裕亭殡仪馆), the funeral parlour at Taman Skudai Baru, or at home for landed houses.'],
+          ['Choose a wake venue', 'Options include the Tiong Hua Memorial Park funeral parlour (绵裕亭殡仪馆), a funeral parlour around Skudai, or a wake at a suitable landed home.'],
           ['Procession and cremation', 'After the wake, the procession goes to the crematorium. The cemeteries run by the Johor Bahru Tiong Hua Association offer cremation, and some families choose private memorial parks such as Nirvana in Ulu Tiram.'],
           ['Bone collection and ashes', 'We guide the family through bone collection. The ashes can go to a columbarium, a memorial park or as the family wishes.'],
         ] },
@@ -157,7 +157,7 @@ export const jbPages: AreaPage[] = [
       ],
       faqs: [
         ['Do we need to find the monks ourselves?', 'If you have a temple, we follow its arrangements. If not, we can contact one for you.'],
-        ['Where can a Buddhist wake be held in JB?', 'For example, at the Tiong Hua Memorial Park funeral parlour, the funeral parlour at Taman Skudai Baru, or at home for landed houses.'],
+        ['Where can a Buddhist wake be held in JB?', 'For example, at the Tiong Hua Memorial Park funeral parlour, a funeral parlour around Skudai, or a wake at a suitable landed home.'],
         ['Must a Buddhist funeral be a cremation?', 'No. Most choose cremation, but burial is also possible.'],
       ],
     },
