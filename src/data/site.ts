@@ -118,9 +118,9 @@ export const petWaLink = (lang: Lang) =>
     lang === 'zh' ? '你好，我想询问祥鹤的宠物殡葬服务。' : 'Hi, I would like to ask about your pet funeral services.'
   )}`;
 
-export const waLink = (lang: Lang) =>
+export const waLink = (lang: Lang, message?: string) =>
   `https://wa.me/${brand.whatsapp}?text=${encodeURIComponent(
-    lang === 'zh' ? '你好，我想询问祥鹤的殡仪服务。' : 'Hi, I would like to ask about your funeral services.'
+    message ?? (lang === 'zh' ? '你好，我想询问祥鹤的殡仪服务。' : 'Hi, I would like to ask about your funeral services.')
   )}`;
 
 export const mapEmbed = (b: Branch) =>
