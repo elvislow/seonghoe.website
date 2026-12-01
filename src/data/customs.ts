@@ -315,4 +315,30 @@ export const articles: Article[] = [
       ],
     },
   },
+  {
+    slug: 'ming-jing',
+    title: '铭旌（女婿布）是什么？出殡队伍前面的红布',
+    summary: '出殡队伍前面那条长长的红布，叫铭旌，也叫女婿布。在一些华人家庭里，这是女婿送给岳父或岳母的一份心意。',
+    date: '2026-12-01',
+    body: [
+      '在我们这里，有些华人丧礼出殡时，队伍最前面会看到一条长长的红布。这条红布叫铭旌，也有人叫它「女婿布」。',
+      '家里的岳父或岳母走了，女婿会送上一条铭旌。上面写着长辈的称谓、名字和享寿，也会署上女婿自己的名字。',
+      '老一辈讲，女婿是半子。岳父、岳母走了，送上铭旌，是女婿向长辈道别的一份心意和敬意。',
+      '出殡那天，铭旌走在队伍前面。现在有些家庭会把它绑在头车上，这辆车也有人叫「女婿车」。',
+      '有的家庭选火化，会把铭旌盖在棺木上，随棺木一起火化。选土葬的家庭，也有把铭旌盖在棺木上，随棺木一起入土的做法。',
+      '各地、各家习俗略有不同。要不要准备铭旌、出殡当天怎么安排，可以先跟家里的长辈商量。',
+    ],
+    en: {
+      title: 'What Is Ming Jing? The Red Funeral Banner from the Son-in-Law',
+      summary: 'In some Malaysian Chinese families, a son-in-law gives a long red banner called a ming jing in memory of his late father-in-law or mother-in-law.',
+      body: [
+        'At some Chinese funerals here in Malaysia, you may see a long red banner at the front of the funeral procession. It is called a ming jing (铭旌). Some families also call it the son-in-law’s banner (女婿布).',
+        'When a father-in-law or mother-in-law passes away, the son-in-law presents the banner. It bears the deceased’s title, name and age at death, along with the son-in-law’s own name.',
+        'The older generation say a son-in-law is like half a son to the family. Giving the banner is his way of paying his respects and saying goodbye.',
+        'On the day of the funeral, the banner goes near the front of the procession. Today some families fasten it to the lead vehicle, sometimes called the son-in-law’s car (女婿车).',
+        'Some families who choose cremation lay the banner over the casket and have it cremated together with the casket. When the family chooses burial, the banner may likewise be laid over the casket and buried with it.',
+        'Customs vary by place and family. If you are deciding whether to prepare a banner or how to use it on the day, ask the elders in your family how they would like to do it.',
+      ],
+    },
+  },
 ];

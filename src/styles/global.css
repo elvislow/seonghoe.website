@@ -418,6 +418,8 @@ figure { margin: 0; }
 }
 @media (max-width: 900px) {
   .svc-index, .collab, .quotes, .faq, .split, .cta-band { grid-template-columns: 1fr; }
+  .split:has(> article.prose) { grid-template-columns: minmax(0, 1fr); }
+  .split:has(> article.prose) .side-card .btn { white-space: normal; line-height: 1.35; }
   .svc-index__intro, .side-card { position: static; }
   .band__row { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
   .band__row .stat { padding-left: 12px; }
