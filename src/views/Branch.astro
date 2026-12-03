@@ -13,25 +13,28 @@ const t = tr(lang); const pre = pfx(lang); const area = b.area[lang];
 const Y = new Date().getFullYear();
 const g = localGuides[b.slug]?.[lang];
 const isJohorBahru = b.slug === 'johor-bahru';
-const jbPath = `${pre}/johor-bahru`;
+const areaPath = `${pre}/${b.slug}`;
 const whatsapp = isJohorBahru ? waLink(lang, t('你好，我想联系祥鹤新山分店，询问新山的殡仪服务。', 'Hi, I’d like to contact the Seong Hoe Johor Bahru branch about funeral services.')) : waLink(lang);
 const faqSchema = g ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: g.faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) } : null;
 ---
 <Base lang={lang} image={b.photo} active="branches" alt={altPath(lang, `/branches/${b.slug}/`)}
   phone={isJohorBahru ? b.phone : undefined} waHref={isJohorBahru ? whatsapp : undefined}
-  title={isJohorBahru ? t('新山殡仪服务｜24 小时殡葬一条龙｜祥鹤殡仪', 'Johor Bahru Funeral Services | 24-Hour Help | Seong Hoe') : t(`${area}殡仪服务 ${Y}｜24 小时殡葬一条龙｜祥鹤${b.name.zh}`, `${area} Funeral Home ${Y} | Funeral Service, Cremation & Burial | Seong Hoe`)}
+  title={isJohorBahru ? t('新山殡仪服务｜24 小时殡葬一条龙｜祥鹤殡仪', 'Johor Bahru Funeral Services | 24-Hour Help | Seong Hoe') : b.isHQ ? t('峇株巴辖祥鹤总店｜殡仪服务、地址与24小时热线', 'Seong Hoe Batu Pahat HQ | Funeral Home & 24-Hour Hotline') : t(`${area}殡仪服务 ${Y}｜24 小时殡葬一条龙｜祥鹤${b.name.zh}`, `${area} Funeral Home ${Y} | Funeral Service, Cremation & Burial | Seong Hoe`)}
   description={isJohorBahru ? t(
     '祥鹤新山分店提供 24 小时接遗体、华人丧礼、灵堂布置、出殡、火化和土葬。位于依斯干达公主城 SILC，服务新山市区、士古来与振林山。新山专线 013-288 3883。',
     'Seong Hoe provides 24-hour funeral services in Johor Bahru, including Chinese funeral arrangements, wake setup, cremation and burial. Call the Iskandar Puteri branch at +60 13-288 3883.',
-  ) : t(`${b.isHQ ? `祥鹤殡仪服务有限公司是一家位于峇株巴辖的 24 小时殡葬服务公司，Google ${googleRating.value} 分家属好评` : `祥鹤殡仪服务有限公司${b.name.zh}是一家位于${b.area.zh}的 24 小时殡葬服务分店`}。半夜打来也有人接，丧礼、法事、火化、土葬一条龙，价钱先讲清楚，不需要的不硬加。地址 ${b.street}，☎ ${b.phoneDisplay}`, `${b.isHQ ? 'Seong Hoe Funeral Service is based in Batu Pahat, Johor, offering 24-hour funeral services' : `Seong Hoe ${b.name.en} is based in ${b.area.en}, Johor, offering 24-hour funeral services`}: planning, rites, cremation and burial. ${b.address}. Call ${b.phoneDisplay}.`)}
+  ) : b.isHQ ? t(
+    '祥鹤峇株巴辖总店位于 Taman Dagang，24 小时热线 016-777 3883。可安排接遗体、灵堂、华人丧礼、火化和土葬。先确认场地和逐项费用，再决定怎么安排。',
+    'Seong Hoe’s Batu Pahat funeral home is at 13, Jalan Zamrud, Taman Dagang. Call +60 16-777 3883 any time for transfers, wake arrangements, cremation or burial.',
+  ) : t(`祥鹤殡仪服务有限公司${b.name.zh}是一家位于${b.area.zh}的 24 小时殡葬服务分店。半夜打来也有人接，丧礼、法事、火化、土葬一条龙，价钱先讲清楚，不需要的不硬加。地址 ${b.street}，☎ ${b.phoneDisplay}`, `Seong Hoe ${b.name.en} is based in ${b.area.en}, Johor, offering 24-hour funeral services: planning, rites, cremation and burial. ${b.address}. Call ${b.phoneDisplay}.`)}
   schema={faqSchema ? [branchSchema(b, Astro.site!), faqSchema] : [branchSchema(b, Astro.site!)]}>
   <PageHead crumbs={[{ href: `${pre}/`, label: t('首页', 'Home') }, { href: `${pre}/branches/`, label: t('分店', 'Branches') }, { href: `${pre}/branches/${b.slug}/`, label: b.name[lang] }]}
     title={isJohorBahru ? t('新山殡仪服务，', 'Funeral services in Johor Bahru,') : t(`${area}殡仪服务，`, `Funeral service in ${area},`)} grey={isJohorBahru ? t('24 小时一条龙。', '24 hours a day.') : t(`祥鹤${b.name.zh}。`, `Seong Hoe ${b.name.en}.`)} lead={g ? g.intro : b.address} />
-  {isJohorBahru && (
+  {(b.isHQ || isJohorBahru) && (
     <div class="wrap">
-      <div class="jb-actions">
-        <a class="btn btn--dark btn--sm" href={`tel:${b.phone}`}>{t('拨打新山专线', 'Call the JB branch')}<span class="disc"><Icon name="phone" /></span></a>
-        <a class="link" href={whatsapp}>{t('WhatsApp 咨询新山服务', 'Ask about JB services on WhatsApp')}<Icon name="arrow" /></a>
+      <div class="branch-actions">
+        <a class="btn btn--dark btn--sm" href={`tel:${b.phone}`}>{isJohorBahru ? t('拨打新山专线', 'Call the JB branch') : t('拨打峇株巴辖总店', 'Call Batu Pahat HQ')}<span class="disc"><Icon name="phone" /></span></a>
+        <a class="link" href={whatsapp}>{isJohorBahru ? t('WhatsApp 咨询新山服务', 'Ask about JB services on WhatsApp') : t('WhatsApp 咨询', 'Ask on WhatsApp')}<Icon name="arrow" /></a>
       </div>
     </div>
   )}
@@ -62,15 +65,16 @@ const faqSchema = g ? { '@context': 'https://schema.org', '@type': 'FAQPage', ma
             <div class="svc-sec" data-reveal>
               <h2 class="h3">{sec.h}</h2>
               {sec.p && <div class="body">{sec.p.map((x) => <p>{x}</p>)}</div>}
-              {isJohorBahru && sec.links && (
-                <div class="jb-actions jb-actions--related">
-                  {sec.links.map(([text, slug]) => <a class="link" href={`${jbPath}/${slug}/`}>{text}<Icon name="arrow" /></a>)}
-                </div>
-              )}
               {sec.steps && (
                 <ol class="steps">
                   {sec.steps.map(([h, d], i) => <li><span class="steps__n">{String(i + 1).padStart(2, '0')}</span><div><strong>{h}</strong><p>{d}</p></div></li>)}
                 </ol>
+              )}
+              {(sec.links || sec.source) && (
+                <div class="branch-actions branch-actions--related">
+                  {sec.links?.map(([text, slug]) => <a class="link" href={`${areaPath}/${slug}/`}>{text}<Icon name="arrow" /></a>)}
+                  {sec.source && <a class="link" href={sec.source[1]}>{sec.source[0]}<Icon name="arrow" /></a>}
+                </div>
               )}
             </div>
           ))}
@@ -142,6 +146,6 @@ const faqSchema = g ? { '@context': 'https://schema.org', '@type': 'FAQPage', ma
   </section>
 </Base>
 <style>
-  .jb-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
-  .jb-actions--related { margin-top: 12px; }
+  .branch-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+  .branch-actions--related { margin-top: 12px; }
 </style>
