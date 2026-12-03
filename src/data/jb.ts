@@ -24,7 +24,7 @@ export const jbPages: AreaPage[] = [
           ['捡骨、安置', '火化后陪家属捡骨，骨灰可以放骨灰楼、纪念园，或者照家里的意思。'],
         ] },
         { h: '新山的火化选择', p: [
-          '新山中华公会管理绵裕亭和振林山一带的殡仪馆、墓园，提供华人社会常用的火化和骨灰安置服务。想要私人纪念园的，也可以选择富贵山庄（乌鲁地南）这类地方。',
+          '新山中华公会绵裕亭火化场在 Jalan Ulu Air Molek 一带。可先确认火化场档期、收费，以及骨灰领取和安置方式。',
           '每个地方的时间、收费和规矩都不一样。家属不用自己一间一间去问，讲清楚家里的想法，我们帮你比较、安排。',
         ] },
       ],
@@ -49,7 +49,7 @@ export const jbPages: AreaPage[] = [
           ['Bone collection and ashes', 'We guide the family through bone collection. The ashes can go to a columbarium, a memorial park or as the family wishes.'],
         ] },
         { h: 'Cremation options in Johor Bahru', p: [
-          'The Johor Bahru Tiong Hua Association manages funeral parlours and cemeteries at Jalan Ulu Air Molek and Gelang Patah, with cremation and columbarium services commonly used by Chinese families. Private memorial parks such as Nirvana in Ulu Tiram are another option.',
+          'The Tiong Hua Association’s crematorium is at its Jalan Ulu Air Molek site. Ask about available times, cremation fees and when the family can collect the ashes.',
           'Times, fees and rules differ at each place. Tell us what your family has in mind and we will compare and arrange it for you.',
         ] },
       ],
@@ -67,15 +67,15 @@ export const jbPages: AreaPage[] = [
     photo: '/img/work-lotus-casket.webp',
     service: 'burial',
     zh: {
-      title: '新山土葬｜绵裕亭、振林山义山墓地安排｜24 小时｜祥鹤新山',
-      desc: '祥鹤殡仪新山分店是一家位于新山的 24 小时殡仪服务分店。新山土葬可选绵裕亭义山、振林山中华墓园或私人纪念园，墓地、出殡和下葬我们帮你安排。电话 013-288 3883。',
+      title: '新山土葬与墓地安排｜绵裕亭、振林山中华山庄｜祥鹤',
+      desc: '查新山土葬和墓地安排，包括绵裕亭义山、振林山中华山庄及墓园联络地址。祥鹤可协助确认墓位、费用、出殡及下葬时间。新山专线 013-288 3883。',
       h1: '新山土葬服务，',
       grey: '义山、墓园帮你安排。',
       intro: `家里在新山选择土葬，祥鹤新山分店协助安排墓地、出殡和下葬。${callZh}`,
       sections: [
         { h: '新山的华人墓地', steps: [
           ['绵裕亭义山', 'Jalan Ulu Air Molek，新山中华公会辖下的华人义山，靠近新山市区。'],
-          ['振林山中华墓园', 'Gelang Patah（Jalan Melawati），也是新山中华公会辖下，离依斯干达公主城的新山分店不远。'],
+          ['振林山中华山庄', '新山中华公会辖下墓园。公会公布的现场办公室地址是 PTD 56093, Jalan Hang Kasturi, Taman Skudai Baru, 81300 Skudai。下葬当天的入口和集合点，请按墓园确认的路线前往。'],
           ['私人纪念园', '例如富贵山庄（乌鲁地南）这类有人管理的纪念园。'],
         ] },
         { h: '土葬用什么寿板', p: [
@@ -83,7 +83,8 @@ export const jbPages: AreaPage[] = [
         ] },
       ],
       faqs: [
-        ['新山有哪些华人义山？', '例如新山中华公会辖下的绵裕亭义山和振林山中华墓园，也有富贵山庄这类私人纪念园。'],
+        ['新山有哪些华人义山？', '例如新山中华公会辖下的绵裕亭义山和振林山中华山庄，也有私人纪念园。'],
+        ['振林山中华山庄地址在哪里？', '新山中华公会公布的现场办公室在 PTD 56093, Jalan Hang Kasturi, Taman Skudai Baru, 81300 Skudai。若要参加下葬，先确认当天的入园路线。'],
         ['墓地要自己去申请吗？', '不用自己一间一间跑，跟我们讲家里的想法，我们帮你问好、安排。'],
         ['新山可以看寿板吗？', '可以，新山分店有展示厅，地址 17, Jalan SILC 2/16, Iskandar Puteri，先 WhatsApp 约时间。'],
       ],
@@ -97,7 +98,7 @@ export const jbPages: AreaPage[] = [
       sections: [
         { h: 'Chinese burial grounds in Johor Bahru', steps: [
           ['Tiong Hua Memorial Park (绵裕亭义山)', 'Jalan Ulu Air Molek, run by the Johor Bahru Tiong Hua Association, close to JB town.'],
-          ['Tiong Hua Memorial Park, Gelang Patah (振林山)', 'Jalan Melawati, Gelang Patah, also run by the association and near our Iskandar Puteri branch.'],
+          ['Tiong Hua Memorial Park near Gelang Patah (振林山中华山庄)', 'The association lists its site office at PTD 56093, Jalan Hang Kasturi, Taman Skudai Baru, 81300 Skudai. Confirm the correct cemetery entrance and meeting point for the burial with the venue.'],
           ['Private memorial parks', 'Such as Nirvana in Ulu Tiram.'],
         ] },
         { h: 'Choosing a casket for burial', p: [
@@ -105,7 +106,8 @@ export const jbPages: AreaPage[] = [
         ] },
       ],
       faqs: [
-        ['Which Chinese cemeteries are in Johor Bahru?', 'For example, the Tiong Hua Memorial Parks at Jalan Ulu Air Molek and Gelang Patah, and private memorial parks such as Nirvana.'],
+        ['Which Chinese cemeteries are in Johor Bahru?', 'For example, the Tiong Hua Memorial Parks at Jalan Ulu Air Molek and near Gelang Patah, as well as private memorial parks.'],
+        ['Where is the Tiong Hua Memorial Park site office in Skudai?', 'The association lists the site office at PTD 56093, Jalan Hang Kasturi, Taman Skudai Baru, 81300 Skudai. Check the route with the venue if you are attending a burial.'],
         ['Do we apply for the plot ourselves?', 'No need. Tell us what your family has in mind and we will arrange it.'],
         ['Can we see caskets in Johor Bahru?', 'Yes, at our JB branch showroom, 17, Jalan SILC 2/16, Iskandar Puteri. WhatsApp us to book a time.'],
       ],
