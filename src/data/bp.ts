@@ -96,7 +96,7 @@ export const bpPages: AreaPage[] = [
           'Whatever your family believes, we explain each step first and remind you of what to do on the day.',
         ] },
         { h: 'Cremation or burial', p: [
-          'For cremation, Batu Pahat families usually use the crematorium at Fairy Park Memorial Park in Bagan (巴莪仙境山庄), followed by bone collection, and the ashes can rest in a columbarium or memorial park. For burial, there is the Batu Pahat Chinese Cemetery on Jalan Tanjong Laboh, and managed memorial parks such as Banang Memorial Park.',
+          'For cremation, Batu Pahat families usually use the crematorium at Fairy Park Johor Memorial Park in Pagoh, Muar (巴莪仙境山庄), followed by bone collection, and the ashes can rest in a columbarium or memorial park. For burial, there is the Batu Pahat Chinese Cemetery on Jalan Tanjong Laboh, and managed memorial parks such as Banang Memorial Park.',
           'You can see caskets in person at our Batu Pahat HQ showroom. Cremation and burial suit different woods, and we will help you choose within your budget.',
         ] },
         { h: 'On the day of the procession', steps: [
@@ -151,7 +151,7 @@ export const bpPages: AreaPage[] = [
         ] },
       ],
       faqs: [
-        ['峇株巴辖的火葬场在哪里？', '峇株巴辖家属可以选巴莪仙境山庄火葬场。火化时间要先约，我们会帮你安排。'],
+        ['峇株巴辖的火葬场在哪里？', '峇株巴辖家属可选麻坡巴莪的柔佛仙境山庄火化馆，地址为 Lot 5460, Jalan Pagoh, 84600 Muar。祥鹤可协助预约火化时间和安排接送。'],
         ['火化后什么时候可以捡骨？', '火化完成后就会安排捡骨，时间看火葬场当天的安排，我们会陪家属一起。'],
         ['骨灰可以放在哪里？', '可以放骨灰塔、纪念园，也可以照家里的意思安排。我们会把选择列出来给你比较。'],
         ['峇株巴辖火化一般在哪一天？', '一般在出殡当天火化，守灵几天看家里安排。火化时间要先跟火葬场约，我们会帮你订好。'],
@@ -175,7 +175,7 @@ export const bpPages: AreaPage[] = [
         { h: 'What happens when you choose a wake before cremation?', steps: [
           ['The wake', 'Held at a funeral parlour, an association hall or at home, for as many days as the family decides.'],
           ['The procession', 'After the wake, the hearse takes your loved one to the crematorium, with the family.'],
-          ['At the crematorium', 'Batu Pahat families can use the crematorium at Fairy Park Memorial Park in Bagan (巴莪仙境山庄). We confirm the time for you.'],
+          ['At the crematorium', 'Batu Pahat families can use the crematorium at Fairy Park Johor Memorial Park in Pagoh, Muar (巴莪仙境山庄). We confirm the time for you.'],
           ['The final farewell', 'A last goodbye before cremation, with any customs explained on the day.'],
           ['Bone collection', 'After cremation, we guide the family through collecting the remains into the urn.'],
           ['Placing the ashes', 'In a columbarium, a memorial park, or as the family wishes.'],
@@ -188,7 +188,7 @@ export const bpPages: AreaPage[] = [
         ] },
       ],
       faqs: [
-        ['Where is the crematorium for Batu Pahat?', 'Batu Pahat families can use the crematorium at Fairy Park Memorial Park in Bagan (巴莪仙境山庄). Cremation times must be booked, and we arrange this for you.'],
+        ['Where is the crematorium for Batu Pahat?', 'One option is the crematorium at Fairy Park Johor Memorial Park, Lot 5460, Jalan Pagoh, 84600 Muar. Our Batu Pahat HQ can confirm the booking and arrange the transfer.'],
         ['When is bone collection done?', 'After the cremation is complete, depending on the crematorium\'s schedule that day. We stay with the family throughout.'],
         ['Where can the ashes be placed?', 'In a columbarium, a memorial park, or as your family wishes. We will lay out the options for you to compare.'],
         ['When does the cremation usually take place?', 'Usually on the day of the procession, after the wake. The cremation time has to be booked with the crematorium, and we do this for you.'],
@@ -232,8 +232,9 @@ export const bpPages: AreaPage[] = [
       ],
     },
     en: {
-      title: 'Burial in Batu Pahat | Cemetery Plots Arranged, 24/7 | Seong Hoe',
-      desc: 'Burial in Batu Pahat: Seong Hoe arranges the cemetery plot, procession and burial, and you can see caskets at our HQ showroom. Open 24/7, call +60 16-777 3883.',
+      title: 'Burial Services in Batu Pahat | Cemetery Plots | Seong Hoe',
+      showYear: false,
+      desc: 'Need to arrange a burial in Batu Pahat? Compare Chinese cemetery and memorial park options. Seong Hoe helps check plots, fees and burial times. Call +60 16-777 3883.',
       h1: 'Burial in Batu Pahat,',
       grey: 'from the plot to the final rites.',
       intro: `For families choosing burial, our Batu Pahat HQ helps arrange the burial plot, the procession and the burial itself, staying with you at every step. ${callEn}`,
