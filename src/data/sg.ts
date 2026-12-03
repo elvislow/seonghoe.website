@@ -20,7 +20,7 @@ export const sgPages: AreaPage[] = [
         { h: '新文龙的家庭，火化这样安排', steps: [
           ['守灵', '在自己家里、附近的礼堂，或者峇株巴辖市区的殡仪馆守灵，看家里方便。'],
           ['出殡', '守灵结束后出殡，灵车从新文龙送往火葬场。'],
-          ['火化', '新文龙属于峇株巴辖县，火化一般去峇株巴辖，例如巴莪仙境山庄火葬场，时间我们帮你约好。'],
+          ['火化', '新文龙家属可选择麻坡巴莪（Pagoh）的仙境山庄火化馆，时间我们帮你约好。'],
           ['捡骨、安置', '火化后陪家属捡骨，骨灰放骨灰塔、纪念园，或照家里的意思。'],
         ] },
         { h: '在地分店的好处', p: [
@@ -29,7 +29,7 @@ export const sgPages: AreaPage[] = [
       ],
       faqs: [
         ['新文龙有人走了，可以马上打来吗？', '可以，新文龙分店 24 小时有人接，电话 016-777 3883。'],
-        ['新文龙火化要去哪里？', '新文龙属于峇株巴辖县，火化一般去峇株巴辖，例如巴莪仙境山庄火葬场。'],
+        ['新文龙火化要去哪里？', '新文龙家属可选择麻坡巴莪（Pagoh）的仙境山庄火化馆。'],
         ['新文龙分店在哪里？', '1, Jalan Sri Bahagia 1, Taman Sri Bahagia, 83200 Senggarang, Johor。'],
       ],
     },
@@ -43,7 +43,7 @@ export const sgPages: AreaPage[] = [
         { h: 'How a cremation works for Senggarang families', steps: [
           ['The wake', 'At home, at a nearby hall, or at a funeral parlour in Batu Pahat town.'],
           ['The procession', 'The hearse goes from Senggarang to the crematorium.'],
-          ['Cremation', 'Senggarang is in Batu Pahat district, so cremation is usually in Batu Pahat, for example at the Bagan Fairy Park crematorium (巴莪仙境山庄). We book the time for you.'],
+          ['Cremation', 'Families in Senggarang can arrange cremation at the Fairy Park crematorium in Pagoh, Muar (巴莪仙境山庄). We book the time for you.'],
           ['Bone collection and ashes', 'We guide the family through bone collection; the ashes go to a columbarium, memorial park or as you wish.'],
         ] },
         { h: 'Why a local branch helps', p: [
@@ -52,7 +52,7 @@ export const sgPages: AreaPage[] = [
       ],
       faqs: [
         ['Someone has passed away in Senggarang. Can I call now?', 'Yes. Our Senggarang branch answers 24 hours a day on +60 16-777 3883.'],
-        ['Where are cremations for Senggarang held?', 'Senggarang is in Batu Pahat district, so usually in Batu Pahat, for example at the Bagan Fairy Park crematorium.'],
+        ['Where are cremations for Senggarang held?', 'One option for families in Senggarang is the Fairy Park crematorium in Pagoh, Muar.'],
         ['Where is your Senggarang branch?', '1, Jalan Sri Bahagia 1, Taman Sri Bahagia, 83200 Senggarang, Johor.'],
       ],
     },
