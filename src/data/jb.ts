@@ -20,12 +20,25 @@ export const jbPages: AreaPage[] = [
         { h: '在新山火化，一般这样走', steps: [
           ['先打电话', '人在医院、家里或疗养院走了，打新山分店专线，我们派人和车过去。'],
           ['选灵堂', '家属可考虑中华公会绵裕亭殡仪馆、士古来一带的殡仪馆，或在合适的有地住宅设灵堂。'],
-          ['出殡、火化', '守灵结束后出殡，送往火葬场。新山中华公会辖下的墓园设有火化服务，也有家属选择富贵山庄这类私人纪念园。'],
-          ['捡骨、安置', '火化后陪家属捡骨，骨灰可以放骨灰楼、纪念园，或者照家里的意思。'],
+          ['出殡', '守灵结束后出殡，灵车送往火葬场，家属送最后一程。'],
+          ['到火葬场', '新山中华公会辖下的墓园设有火化服务，也有家属选择富贵山庄这类私人纪念园。我们会先帮家属确认时间。'],
+          ['最后告别', '火化前做最后的告别，有什么规矩、要不要回避，到时会提醒。'],
+          ['捡骨', '火化完成后，我们陪家属捡骨，放进骨灰罐。'],
+          ['安置骨灰', '放骨灰楼、纪念园，或者照家里的意思安排。'],
+        ] },
+        { h: '直接火化，还是守灵后再火化？', p: [
+          '直接火化：不办守灵，我们安排接送和火葬场时间，家属可以问清楚要不要做简单的告别，以及骨灰怎么领。',
+          '守灵后火化：我们帮你选灵堂和守灵天数，安排要做的仪式，最后用灵车送到火葬场。',
         ] },
         { h: '新山的火化选择', p: [
           '新山中华公会绵裕亭火化场在 Jalan Ulu Air Molek 一带。可先确认火化场档期、收费，以及骨灰领取和安置方式。',
           '每个地方的时间、收费和规矩都不一样。家属不用自己一间一间去问，讲清楚家里的想法，我们帮你比较、安排。',
+        ] },
+        { h: '火化前，家里要先想好的几件事', p: [
+          '守灵几天、灵堂设在哪里、做什么宗教仪式、骨灰之后放在哪里。这几样决定了整个丧礼怎么安排，也决定了费用。不用一次想好，先跟我们讲家里的情况，我们一样一样列出来给你看。',
+        ] },
+        { h: '火化用什么棺木', p: [
+          '火化一般不需要选最重最硬的木。祥鹤有不同木料的寿板，颜色、雕花、价钱都不一样，可以先约时间，来新山分店的展示厅看实物再决定。',
         ] },
       ],
       faqs: [
@@ -33,6 +46,10 @@ export const jbPages: AreaPage[] = [
         ['新山火化可以去哪里？', '例如新山中华公会辖下的墓园，或者富贵山庄这类私人纪念园。我们会按家里的预算和地点帮你安排。'],
         ['新山分店在哪里？', '17, Jalan SILC 2/16, Kawasan Perindustrian SILC, Iskandar Puteri, 79150 Johor。'],
         ['可以直接火化，不办守灵吗？', '可以。有的家庭想简单处理，我们一样帮你安排。'],
+        ['新山火化一般在哪一天？', '一般在出殡当天火化，守灵几天看家里安排。火化时间要先跟火葬场约，我们会帮你订好。'],
+        ['火化后什么时候可以捡骨？', '火化完成后就会安排捡骨，时间看火葬场当天的安排，我们会陪家属一起。'],
+        ['骨灰可以放在哪里？', '可以放骨灰楼、纪念园，也可以照家里的意思安排。我们会把选择列出来给你比较。'],
+        ['新山火化费用怎么算？', '主要看寿板、守灵天数和地点、法事、火葬场费用，还有骨灰放在哪里。我们会先把配套和价钱讲清楚，不需要的不硬加。'],
       ],
     },
     en: {
@@ -45,12 +62,25 @@ export const jbPages: AreaPage[] = [
         { h: 'How a cremation works in Johor Bahru', steps: [
           ['Call us first', 'Whether at hospital, at home or in a care home, call our JB line and we will send our team and vehicle.'],
           ['Choose a wake venue', 'Options include the Tiong Hua Memorial Park funeral parlour (绵裕亭殡仪馆), a funeral parlour around Skudai, or a wake at a suitable landed home.'],
-          ['Procession and cremation', 'After the wake, the procession goes to the crematorium. The cemeteries run by the Johor Bahru Tiong Hua Association offer cremation, and some families choose private memorial parks such as Nirvana in Ulu Tiram.'],
-          ['Bone collection and ashes', 'We guide the family through bone collection. The ashes can go to a columbarium, a memorial park or as the family wishes.'],
+          ['The procession', 'After the wake, the hearse takes your loved one to the crematorium, with the family.'],
+          ['At the crematorium', 'The cemeteries run by the Johor Bahru Tiong Hua Association offer cremation, and some families choose private memorial parks such as Nirvana in Ulu Tiram. We confirm the time for you.'],
+          ['The final farewell', 'A last goodbye before cremation, with any customs explained on the day.'],
+          ['Bone collection', 'After cremation, we guide the family through collecting the remains into the urn.'],
+          ['Placing the ashes', 'In a columbarium, a memorial park, or as the family wishes.'],
+        ] },
+        { h: 'Direct cremation or cremation after a wake?', p: [
+          'With direct cremation, we arrange transport and book the crematorium. Your family can ask about a short farewell and how to collect the ashes.',
+          'With a wake before cremation, we help you choose a venue and the number of days, coordinate any rites you want, and arrange the hearse to the crematorium.',
         ] },
         { h: 'Cremation options in Johor Bahru', p: [
           'The Tiong Hua Association’s crematorium is at its Jalan Ulu Air Molek site. Ask about available times, cremation fees and when the family can collect the ashes.',
           'Times, fees and rules differ at each place. Tell us what your family has in mind and we will compare and arrange it for you.',
+        ] },
+        { h: 'Things to decide before a cremation', p: [
+          'How many days the wake will be, where it will be held, which religious rites to follow and where the ashes will rest. These shape the whole funeral and its cost. You do not need to decide everything at once. Tell us about your family and we will set out each option for you.',
+        ] },
+        { h: 'Choosing a casket for cremation', p: [
+          'A cremation usually does not need the heaviest hardwood. We have caskets in different woods, colours and carving styles. Book a time to see them at our JB branch showroom.',
         ] },
       ],
       faqs: [
@@ -58,6 +88,10 @@ export const jbPages: AreaPage[] = [
         ['Where can we hold a cremation in Johor Bahru?', 'For example, at the cemeteries run by the Johor Bahru Tiong Hua Association, or at private memorial parks such as Nirvana. We arrange it to suit your budget and location.'],
         ['Where is your Johor Bahru branch?', '17, Jalan SILC 2/16, Kawasan Perindustrian SILC, Iskandar Puteri, 79150 Johor.'],
         ['Can we arrange a direct cremation without a wake?', 'Yes. Some families prefer a simple direct cremation, and we can arrange that too.'],
+        ['When does a cremation in Johor Bahru usually take place?', 'Usually on the day of the procession, after the wake. The cremation time has to be booked with the crematorium, and we do this for you.'],
+        ['When is bone collection done?', 'After the cremation is complete, depending on the crematorium\'s schedule that day. We stay with the family throughout.'],
+        ['Where can the ashes be placed?', 'In a columbarium, a memorial park, or as your family wishes. We will lay out the options for you to compare.'],
+        ['How is the cost of a cremation in Johor Bahru worked out?', 'It mainly depends on the casket, the length and venue of the wake, the rites, the crematorium fee and where the ashes will rest. We explain packages and costs upfront and never add items you do not need.'],
       ],
     },
   },

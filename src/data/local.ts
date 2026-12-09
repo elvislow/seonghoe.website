@@ -103,7 +103,7 @@ export const localGuides: Record<string, Record<Lang, LocalGuide>> = {
         ], links: [['了解新山火化与捡骨流程', 'cremation'], ['了解新山土葬与墓地安排', 'burial']] },
         { h: '新山分店有展示厅', p: [
           '寿板可以到新山分店的展示厅看实物，先打 013-288 3883 或 WhatsApp 约时间。',
-        ] },
+        ], links: [['新山长生店：4 种木料怎么选', 'caskets']] },
       ],
       faqs: [
         ['依斯干达公主城、士古来、振林山一带，也可以叫你们吗？', '可以。新山分店就在依斯干达公主城 SILC，去士古来、振林山和新山市区都方便，24 小时打 013-288 3883。'],
@@ -134,7 +134,7 @@ export const localGuides: Record<string, Record<Lang, LocalGuide>> = {
         ], links: [['Cremation in Johor Bahru', 'cremation'], ['Burial and cemetery arrangements in Johor Bahru', 'burial']] },
         { h: 'A showroom at our JB branch', p: [
           'You can see our caskets at the JB branch showroom. Call +60 13-288 3883 or WhatsApp us to book a time.',
-        ] },
+        ], links: [['Caskets in Johor Bahru: 4 woods compared', 'caskets']] },
       ],
       faqs: [
         ['Do you also serve Iskandar Puteri, Skudai and Gelang Patah?', 'Yes. Our JB branch is in SILC, Iskandar Puteri, close to Skudai, Gelang Patah and JB town. Call +60 13-288 3883, 24 hours a day.'],
