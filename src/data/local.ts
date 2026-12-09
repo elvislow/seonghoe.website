@@ -87,7 +87,7 @@ export const localGuides: Record<string, Record<Lang, LocalGuide>> = {
     zh: {
       intro: '祥鹤在新山（Johor Bahru，JB）提供 24 小时殡葬一条龙服务。家属可拨新山专线 013-288 3883，安排接遗体、华人丧礼、灵堂、火化或土葬。分店在依斯干达公主城（Iskandar Puteri，也称 Nusajaya）SILC，服务新山市区、士古来和振林山。',
       sections: [
-        { h: '在新山，家人刚过世怎么办？', p: [
+        { h: '在新山，家人刚过世怎么办？', links: [['新山丧礼流程', 'funeral-guide']], p: [
           '先打新山专线 013-288 3883，告诉我们家人是在医院、家里还是护理院过世，以及所在地点。我们会先说明眼下要做什么，再按家属需要安排接送与后续丧礼。',
         ] },
         { h: '新山华人殡葬一条龙包括什么？', p: [
@@ -101,6 +101,9 @@ export const localGuides: Record<string, Record<Lang, LocalGuide>> = {
         { h: '新山火化、火葬和土葬安排', p: [
           '绵裕亭有殡仪馆和火化场，振林山中华山庄是墓园，也有安置骨灰的设施。告诉我们家里要安排守灵、火化还是安葬，我们会协助确认场地、费用和当天的目的地。',
         ], links: [['了解新山火化与捡骨流程', 'cremation'], ['了解新山土葬与墓地安排', 'burial']] },
+        { h: '新山周边地区，我们一样过去', p: [
+          '新山市区，以及士古来（Skudai）和振林山（Gelang Patah）一带，家里有人走了，一样打 013-288 3883，我们从新山分店派人和车过去。',
+        ] },
         { h: '新山分店有展示厅', p: [
           '寿板可以到新山分店的展示厅看实物，先打 013-288 3883 或 WhatsApp 约时间。',
         ], links: [['新山长生店：4 种木料怎么选', 'caskets']] },
@@ -118,7 +121,7 @@ export const localGuides: Record<string, Record<Lang, LocalGuide>> = {
     en: {
       intro: 'Seong Hoe provides 24-hour funeral services in Johor Bahru (JB), including transfers, Chinese funeral arrangements, wake setup, cremation and burial. Call our Iskandar Puteri branch at +60 13-288 3883. Based in the SILC industrial area in Iskandar Puteri (formerly Nusajaya), we serve JB town, Skudai and Gelang Patah.',
       sections: [
-        { h: 'What to do after a death in Johor Bahru', p: [
+        { h: 'What to do after a death in Johor Bahru', links: [['A family\'s guide to funerals in JB', 'funeral-guide']], p: [
           'Call +60 13-288 3883 and tell us whether your loved one passed away in hospital, at home or in a care facility, and where they are. We’ll explain the immediate next step and help arrange the transfer and funeral.',
         ] },
         { h: 'What a full Chinese funeral service includes', p: [
@@ -132,6 +135,9 @@ export const localGuides: Record<string, Record<Lang, LocalGuide>> = {
         { h: 'Cremation and burial in Johor Bahru', p: [
           'The Tiong Hua Association’s Jalan Ulu Air Molek site has a funeral parlour and crematorium. Its Tiong Hua Memorial Park near Gelang Patah has burial and columbarium facilities. Tell us which arrangements you need and we can confirm the venue, fees and address for the day.',
         ], links: [['Cremation in Johor Bahru', 'cremation'], ['Burial and cemetery arrangements in Johor Bahru', 'burial']] },
+        { h: 'We also serve the areas around Johor Bahru', p: [
+          'Besides JB town, families in Skudai and Gelang Patah can call +60 13-288 3883 at any hour, and we will send our team and vehicle from our Iskandar Puteri branch.',
+        ] },
         { h: 'A showroom at our JB branch', p: [
           'You can see our caskets at the JB branch showroom. Call +60 13-288 3883 or WhatsApp us to book a time.',
         ], links: [['Caskets in Johor Bahru: 4 woods compared', 'caskets']] },
