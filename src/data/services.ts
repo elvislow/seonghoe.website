@@ -201,11 +201,15 @@ export const services: Service[] = [
   },
   {
     slug: 'cremation',
+    seo: {
+      zh: { title: '火葬服务与火化安排｜柔佛峇株巴辖・新山・新文龙｜祥鹤殡仪', h1: '柔佛火葬服务与火化安排', desc: '祥鹤为峇株巴辖、新山及新文龙家属安排火葬服务。了解火化当天流程、费用明细、文件确认和骨灰安置。24小时热线 016-777 3883。' },
+      en: { title: 'Cremation Services in Johor | Batu Pahat, Johor Bahru & Senggarang | Seong Hoe', h1: 'Cremation Services in Johor', desc: 'Arrange cremation in Batu Pahat, Johor Bahru or Senggarang. Seong Hoe explains costs, paperwork and options for ashes. Call +60 16-777 3883 anytime.' },
+    },
     photo: '/img/work-hearse-classic.webp',
     title: { zh: '火化服务', en: 'Cremation' },
     intro: {
-      zh: '从出殡到火化，再到骨灰安置，祥鹤协助家属安排整个过程。',
-      en: 'From the funeral procession to cremation and the placement of ashes, Seong Hoe helps the family arrange the whole process.',
+      zh: '在峇株巴辖、新山或新文龙安排火化，您可以先告诉祥鹤家人所在的地点和希望举行告别仪式的地方。我们会和您确认接送、出殡、火化和骨灰安置的安排。',
+      en: 'To arrange a cremation in Batu Pahat, Johor Bahru or Senggarang, tell us where your loved one is and where you would like to hold the farewell. We can then discuss transport, the cremation and where to place the ashes.',
     },
     body: {
       zh: [
@@ -235,10 +239,16 @@ export const services: Service[] = [
     },
     faqs: {
       zh: [
+        ['火葬服务费用包括什么？', '比较报价时，可以逐项问清楚灵车接送、棺木、火化场收费和骨灰瓮是否已包括。若要办守灵仪式或安放骨灰，也请确认场地和塔位是否另计。'],
+        ['火化前要准备哪些文件？', '先告诉我们家人是在家中还是医院离世，以及手上已有的文件。预约前，请与负责安排的分店核对火化场要求的文件、正本或副本，以及由谁办理。'],
+        ['火葬和土葬有什么分别？', '火葬后，家属需要决定如何安置骨灰。土葬则要先确认墓地和下葬安排。比较费用时，可把骨灰安置或墓地的费用一起算进去。'],
         ['火化后骨灰一定要放骨灰塔吗？', '不一定。可以放骨灰塔、墓园，也可以海葬，照家里的意思决定，我们帮你一起比较。'],
         ['火化当天家属要做什么？', '家属跟着送最后一程、做最后的告别，其他的事我们会处理，有什么规矩到时会先讲。'],
       ],
       en: [
+        ['What does a cremation quote include?', 'Ask whether transport, the coffin, crematorium fees and the urn are included. If you plan a wake or want a columbarium niche, check whether the venue and niche are priced separately.'],
+        ['What paperwork should we prepare?', 'Tell the branch whether your loved one died at home or in hospital and which documents you already have. Before booking, confirm what the crematorium requires, whether originals are needed and who will submit them.'],
+        ['How do cremation and burial differ?', 'With cremation, you decide where to place the ashes. Burial requires a cemetery plot and arrangements for interment. Include the cost of a niche or burial plot when comparing quotes.'],
         ['Must the ashes go to a columbarium?', 'Not necessarily. A columbarium, a cemetery or sea scattering, as your family wishes. We help you compare.'],
         ['What does the family do on the day?', 'Accompany the final journey and say goodbye. We take care of the rest and explain any customs beforehand.'],
       ],
