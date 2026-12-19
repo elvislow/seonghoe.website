@@ -93,7 +93,7 @@ export const localGuides: Record<string, Record<Lang, LocalGuide>> = {
         { h: '新山华人殡葬一条龙包括什么？', p: [
           '从接遗体、布置灵堂、安排法事和司仪，到出殡、火化或土葬，祥鹤新山分店都可以一手包办。佛教、道教、基督教、天主教和自由信仰的丧礼都可以安排，家里不懂规矩也没关系，每一步我们会在旁边提醒。',
         ], links: [['佛教丧礼', 'buddhist-funeral'], ['道教丧礼', 'taoist-funeral'], ['基督教与天主教丧礼', 'christian-funeral']] },
-        { h: '新山中华公会绵裕亭殡仪馆与其他灵堂', p: ['安排守灵时，先确认亲友前往是否方便、要用哪一间厅、守灵几晚，以及场地费包含哪些设施。祥鹤新山分店可协助向场地方确认。'], source: ['新山中华公会墓园官方联络资料', tiongHuaJohorBahru], steps: [
+        { h: '新山中华公会绵裕亭殡仪馆与其他灵堂', links: [['新山殡仪馆、灵堂怎么选', 'funeral-parlours']], p: ['安排守灵时，先确认亲友前往是否方便、要用哪一间厅、守灵几晚，以及场地费包含哪些设施。祥鹤新山分店可协助向场地方确认。'], source: ['新山中华公会墓园官方联络资料', tiongHuaJohorBahru], steps: [
           ['中华公会绵裕亭殡仪馆', '地址是 1A, Jalan Ulu Air Molek, 80300 Johor Bahru，由新山中华公会管理。出发前先确认礼厅号码和开放时间。'],
           ['士古来一带的殡仪馆', '如果亲友多住在士古来一带，可以请我们帮忙了解合适的场地和档期。'],
           ['自己家里', '如家里是有地住宅，可以先让我们了解现场，再讨论搭棚和灵堂布置。'],
@@ -129,7 +129,7 @@ export const localGuides: Record<string, Record<Lang, LocalGuide>> = {
         { h: 'What a full Chinese funeral service includes', p: [
           'From collecting the deceased and setting up the wake to rites, a master of ceremonies, the procession, cremation or burial, our JB branch can take care of everything. We arrange Buddhist, Taoist, Christian, Catholic and freethinker funerals, and guide you through every custom.',
         ], links: [['Buddhist funerals', 'buddhist-funeral'], ['Taoist funerals', 'taoist-funeral'], ['Christian and Catholic funerals', 'christian-funeral']] },
-        { h: 'Funeral parlours and wake venues in Johor Bahru', p: ['Check which hall is available, how many nights you need and what the venue fee covers. Our Iskandar Puteri branch can help you compare options and contact the venue.'], source: ['Johor Bahru Tiong Hua Association contact details', tiongHuaJohorBahru], steps: [
+        { h: 'Funeral parlours and wake venues in Johor Bahru', links: [['How to choose a funeral parlour in JB', 'funeral-parlours']], p: ['Check which hall is available, how many nights you need and what the venue fee covers. Our Iskandar Puteri branch can help you compare options and contact the venue.'], source: ['Johor Bahru Tiong Hua Association contact details', tiongHuaJohorBahru], steps: [
           ['Tiong Hua Memorial Park funeral parlour (绵裕亭殡仪馆)', 'At 1A, Jalan Ulu Air Molek, 80300 Johor Bahru, and managed by the Johor Bahru Tiong Hua Association. Check the hall number and visiting hours before setting out.'],
           ['Funeral parlours around Skudai', 'If many of your relatives live nearby, ask us to help check which local venues have a suitable hall available.'],
           ['At home', 'If your family lives in a landed home, tell us about the space so we can discuss the tent and wake setup.'],

@@ -113,6 +113,67 @@ export const jbPages: AreaPage[] = [
     },
   },
   {
+    slug: 'funeral-parlours',
+    icon: 'pin',
+    photo: '/img/work-altar.webp',
+    zh: {
+      title: '新山殡仪馆、灵堂怎么选？绵裕亭、士古来｜祥鹤新山',
+      desc: '新山（Johor Bahru）守灵可以在哪里？绵裕亭冷气殡仪馆、士古来富贵纪念馆，还是在家搭棚？地点、设施和要先确认的事，一页讲清楚。祥鹤新山 24 小时，☎ 013-288 3883',
+      h1: '新山殡仪馆、灵堂怎么选，',
+      grey: '先看亲友怎么来。',
+      intro: `家里有人走了，在新山守灵大概有三种选择：殡仪馆、纪念园的礼厅，或者在家里搭棚。选哪一个，主要看亲友从哪里来、会来多少人、守灵几晚。下面把新山常见的地点整理给你看。${callZh}`,
+      sections: [
+        { h: '新山常见的守灵地点', steps: [
+          ['新山中华公会绵裕亭冷气殡仪馆', '由新山中华公会管理，2019 年启用。两层楼，有 4 个冷气礼厅，礼厅有隔音，门口和厅里有屏幕可以放往生者的照片。楼上有客房，外地回来的亲戚可以过夜，楼下有花店和咖啡座。祥鹤新山最常帮家属安排在这里。'],
+          ['富贵纪念馆（士古来）Nirvana Memorial Center Skudai', '在 Jalan Skudai – Gelang Patah，往依斯干达公主城、士古来和振林山都方便。亲友多住在新山西边的，可以考虑这里。'],
+          ['在家里搭棚', '住有地房屋的，可以在家门口搭帐篷设灵堂，邻居亲戚来往方便。帐篷、桌椅、灯我们都可以安排。'],
+        ] },
+        { h: '选灵堂之前，先问这几件事', p: [
+          '亲友大多从哪里来？会来多少人？要守几晚？要不要让外地亲戚过夜？出殡后去哪个火化场或墓地？',
+          '这几样决定了选哪里最方便。每个场地的厅数、档期、租金和规矩都不一样，而且会变，最新的以场地方公布为准。',
+        ] },
+        { h: '档期我们帮你问', p: [
+          '家属当下很乱，不用自己一间一间打电话。告诉我们家里的情况，祥鹤新山会帮你确认场地有没有空、费用包含什么，再一起决定。',
+        ] },
+      ],
+      faqs: [
+        ['新山殡仪馆可以守几晚？', '看场地的规定和家里的安排，3 天、5 天、7 天都有。告诉我们打算守几晚，我们先帮你问场地档期。'],
+        ['绵裕亭殡仪馆在哪里？', '在新山中华公会绵裕亭一带，由中华公会管理。确切礼厅和档期，可以让我们帮你向中华公会确认。'],
+        ['外地亲戚可以在殡仪馆过夜吗？', '绵裕亭冷气殡仪馆楼上有客房，可以让外地亲戚过夜。其他场地要先问清楚。'],
+        ['士古来一带有殡仪馆吗？', '有，例如在 Jalan Skudai – Gelang Patah 的富贵纪念馆（士古来）。可以先问我们帮你确认档期和使用条件。'],
+        ['新山殡仪馆租金多少？', '每个场地、每种厅都不一样，也会调整。我们会先帮你问最新价钱，连同配套一起列清楚给你看。'],
+      ],
+    },
+    en: {
+      title: 'Funeral Parlours in Johor Bahru: Where to Hold the Wake | Seong Hoe JB',
+      desc: 'Where can you hold a wake in Johor Bahru? The Mian Yu Ting air-conditioned funeral parlour, Nirvana Memorial Center in Skudai, or at home. Locations, facilities and what to check first. Seong Hoe JB, 24/7: +60 13-288 3883.',
+      h1: 'Funeral parlours in Johor Bahru,',
+      grey: 'choosing where to hold the wake.',
+      intro: `In Johor Bahru, families usually hold the wake at a funeral parlour, a memorial park hall, or at home. The right choice depends on where relatives are coming from, how many will come and how many nights you plan. Here are the common options. ${callEn}`,
+      sections: [
+        { h: 'Common wake venues in Johor Bahru', steps: [
+          ['Mian Yu Ting air-conditioned funeral parlour (绵裕亭冷气殡仪馆)', 'Run by the Johor Bahru Tiong Hua Association and opened in 2019. A two-storey building with four air-conditioned, soundproofed halls and screens at the entrance and inside for the portrait of your loved one. Upstairs rooms let relatives from out of town stay overnight, and there is a florist and a café downstairs. This is where Seong Hoe JB most often arranges wakes.'],
+          ['Nirvana Memorial Center Skudai (富贵纪念馆士古来)', 'On Jalan Skudai – Gelang Patah, convenient for Iskandar Puteri, Skudai and Gelang Patah. A good option if most relatives live on the west side of JB.'],
+          ['At home', 'Families in landed homes can hold the wake under a tent at the front of the house. We arrange the tent, tables, chairs and lights.'],
+        ] },
+        { h: 'Questions to ask before choosing', p: [
+          'Where are most relatives coming from? How many will come? How many nights? Will anyone need to stay overnight? Which crematorium or cemetery comes after?',
+          'These decide which venue works best. Halls, availability, fees and rules differ at each venue and can change, so the venue’s latest information applies.',
+        ] },
+        { h: 'We check availability for you', p: [
+          'You do not need to call each venue yourself. Tell us about your family and Seong Hoe JB will check which venue is free and what the fee covers, then decide with you.',
+        ] },
+      ],
+      faqs: [
+        ['How many nights can we hold a wake at a JB funeral parlour?', 'It depends on the venue and your family’s plans; three, five or seven nights are common. Tell us your plans and we will check availability.'],
+        ['Where is the Mian Yu Ting funeral parlour?', 'At the Johor Bahru Tiong Hua Association’s Mian Yu Ting grounds. We can confirm the hall and dates with the association for you.'],
+        ['Can relatives stay overnight at the funeral parlour?', 'The Mian Yu Ting air-conditioned funeral parlour has rooms upstairs for relatives. Please check with us for other venues.'],
+        ['Is there a funeral parlour near Skudai?', 'Yes, for example Nirvana Memorial Center Skudai on Jalan Skudai – Gelang Patah. Ask us to check availability and conditions.'],
+        ['How much does a funeral parlour cost in JB?', 'It differs by venue and hall, and prices change. We will check the latest fees and list them with your package.'],
+      ],
+    },
+  },
+  {
     slug: 'cremation',
     icon: 'flame',
     photo: '/img/work-cortege.webp',
