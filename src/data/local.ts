@@ -116,6 +116,8 @@ export const localGuides: Record<string, Record<Lang, LocalGuide>> = {
         ['新山可以火化吗？', '可以，例如新山中华公会辖下的墓园，或者富贵山庄这类私人纪念园。'],
         ['新山殡葬一条龙多少钱？', '费用视守灵天数、灵堂地点、棺木、仪式以及火化或土葬而定。可拨新山分店 013-288 3883，告诉我们家里的安排，先索取逐项报价。'],
         ['新山分店可以看寿板吗？', '可以，新山分店有展示厅，先约时间。'],
+        ['新加坡人在新山过世，可以找你们吗？', '可以。打新山专线 013-288 3883，告诉我们人在哪里。可以在新山办丧礼，也可以跟我们商量把遗体运回新加坡，祥鹤有安排跨国运送遗体。'],
+        ['可以把遗体从新山运回新加坡办丧事吗？', '可以，祥鹤有安排跨国运送遗体。告诉我们人在哪里、丧礼打算在哪里办，我们会先把步骤和要准备的文件讲清楚。'],
       ],
     },
     en: {
@@ -150,6 +152,8 @@ export const localGuides: Record<string, Record<Lang, LocalGuide>> = {
         ['Can we arrange a cremation in Johor Bahru?', 'Yes, for example at the Tiong Hua Association cemeteries or a private memorial park such as Nirvana.'],
         ['How much does a funeral package cost in Johor Bahru?', 'The cost depends on the venue, wake duration, casket, rites, and whether you choose cremation or burial. Call the JB branch on +60 13-288 3883 to discuss the arrangements and ask for an itemised quote.'],
         ['Can we see caskets at the JB branch?', 'Yes, our JB branch has a showroom. Book a time first.'],
+        ['A Singaporean has passed away in Johor Bahru. Can you help?', 'Yes. Call our JB branch on +60 13-288 3883 and tell us where your loved one is. We can arrange the funeral in Johor Bahru, or talk you through bringing your loved one home to Singapore. Seong Hoe arranges repatriation of remains to and from overseas.'],
+        ['Can you bring a loved one from Johor Bahru back to Singapore for the funeral?', 'Yes, we arrange international repatriation of remains. Tell us where your loved one is and where the funeral will be held, and we will explain the steps and documents first.'],
       ],
     },
   },

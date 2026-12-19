@@ -28,7 +28,7 @@ const whatsapp = page.service === 'pet-funeral' ? petWaLink(lang) : isJohorBahru
 )) : undefined;
 ---
 <Base lang={lang} waHref={whatsapp} phone={isJohorBahru ? hq.phone : undefined} image={page.photo} active="branches" alt={altPath(lang, path)} title={isJohorBahru || L.showYear === false ? L.title : L.title.replace(/(｜| \| )/, ` ${Y}$1`)} description={(L.desc ?? L.intro).replace('{R}', googleRating.value)} schema={[serviceSchema, faqSchema]}>
-  <PageHead crumbs={[{ href: `${pre}/`, label: t('首页', 'Home') }, { href: `${pre}/branches/${area}/`, label: areaName }, { href: `${pre}${path}`, label: L.h1.replace(/[，,]$/, '') }]}
+  <PageHead crumbs={[{ href: `${pre}/`, label: t('首页', 'Home') }, { href: `${pre}/branches/${area}/`, label: t(`${areaName}殡仪服务`, `${areaName} funeral services`) }, { href: `${pre}${path}`, label: L.h1.replace(/[，,]$/, '') }]}
     title={L.h1} grey={L.grey} lead={L.intro} />
   <section class="section" style="padding-top:40px">
     <div class="wrap split">
