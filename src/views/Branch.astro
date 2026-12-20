@@ -19,7 +19,7 @@ const faqSchema = g ? { '@context': 'https://schema.org', '@type': 'FAQPage', ma
 ---
 <Base lang={lang} image={b.photo} active="branches" alt={altPath(lang, `/branches/${b.slug}/`)}
   phone={isJohorBahru ? b.phone : undefined} waHref={isJohorBahru ? whatsapp : undefined}
-  title={isJohorBahru ? t('新山殡仪服务｜24 小时殡葬一条龙｜祥鹤殡仪', 'Johor Bahru Funeral Services | 24-Hour Help | Seong Hoe') : b.isHQ ? t('峇株巴辖祥鹤总店｜殡仪服务、地址与24小时热线', 'Seong Hoe Batu Pahat HQ | Funeral Home & 24-Hour Hotline') : t(`${area}殡仪服务 ${Y}｜24 小时殡葬一条龙｜祥鹤${b.name.zh}`, `${area} Funeral Home ${Y} | Funeral Service, Cremation & Burial | Seong Hoe`)}
+  title={isJohorBahru ? t('新山殡仪服务｜24 小时殡葬一条龙｜祥鹤殡仪', 'Funeral Service Johor Bahru | 24-Hour Cremation & Burial | Seong Hoe JB') : b.isHQ ? t('峇株巴辖殡仪服务｜殡葬一条龙、火化、土葬 24 小时｜祥鹤总店', 'Funeral Service Batu Pahat | 24-Hour Cremation & Burial | Seong Hoe HQ') : t(`${area}殡仪服务 ${Y}｜24 小时殡葬一条龙｜祥鹤${b.name.zh}`, `${area} Funeral Home ${Y} | Funeral Service, Cremation & Burial | Seong Hoe`)}
   description={isJohorBahru ? t(
     '祥鹤新山分店提供 24 小时接遗体、华人丧礼、灵堂布置、出殡、火化和土葬。位于依斯干达公主城 SILC，服务新山市区、士古来与振林山。新山专线 013-288 3883。',
     'Seong Hoe provides 24-hour funeral services in Johor Bahru, including Chinese funeral arrangements, wake setup, cremation and burial. Call the Iskandar Puteri branch at +60 13-288 3883.',
