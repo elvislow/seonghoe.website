@@ -165,8 +165,8 @@ export const articles: Article[] = [
   },
   {
     slug: "condolence-money",
-    title: "去吊唁，白金要怎么包？",
-    summary: "白金包单数，用白信封或直接交给家属都可以。离开时丧家给的红线和糖，一个保平安，一个扫去心头苦。",
+    title: "丧礼白金（帛金）怎么包？马来西亚吊唁礼俗",
+    summary: "马来西亚华人丧礼的白金要包多少、怎样写信封、什么时候交给家属？常见习惯是单数，金额没有硬性规定，以家属习俗和心意为主。",
     date: "2026-11-14",
     body: [
       "朋友家里有人走了，要去灵堂吊唁，很多人第一个问题是：白金要包多少？怎么给才不失礼？",
@@ -181,8 +181,8 @@ export const articles: Article[] = [
       "各地习俗略有不同，以上讲法供大家参考，不必迷信。最要紧的是那份心意，家里怎么做，跟长辈商量就好。",
     ],
     en: {
-      title: "Condolence Money at a Chinese Funeral: How Much and How to Give",
-      summary: "Give an odd amount, in a white envelope or handed over directly. The red thread and sweets you receive when leaving are for good luck and to sweeten away the bitterness.",
+      title: "Chinese Funeral Condolence Money in Malaysia: How Much and How to Give",
+      summary: "How much condolence money should you give at a Chinese funeral in Malaysia? Learn the common odd-number custom, white envelope etiquette and when to give it.",
       body: [
         "When someone you know loses a family member and you go to the wake, the first question is often: how much condolence money should I give, and how do I give it properly?",
         "Condolence money, called 白金 or 帛金 (pek kim in Hokkien), is a gift to the bereaved family to help with the cost of the funeral. There is no fixed rule on whether or how much to give. It depends on your relationship and what feels right.",
