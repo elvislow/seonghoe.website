@@ -9,11 +9,11 @@ const { lang } = Astro.props as { lang: Lang };
 const t = tr(lang); const pre = pfx(lang);
 ---
 <Base lang={lang} active="branches" alt={altPath(lang, '/branches/')}
-  title={t('祥鹤分店地址｜峇株巴辖・新山・新文龙｜祥鹤殡仪服务有限公司', 'Branches | Batu Pahat, Johor Bahru, Senggarang | Seong Hoe Funeral Service Sdn. Bhd.')}
-  description={t('祥鹤殡仪服务有限公司三间分店的地址、电话和 Google 地图：峇株巴辖总店、新山分店、新文龙分店，全部 24 小时服务。', 'Addresses, phone numbers and maps for Seong Hoe branches in Batu Pahat, Johor Bahru and Senggarang. All open 24 hours.')}
+  title={t('柔佛殡仪服务范围与分店｜新山・峇株巴辖・新文龙｜祥鹤殡仪', 'Funeral Service Areas in Johor | Branches & Contacts | Seong Hoe')}
+  description={t('祥鹤承接柔佛全州丧礼。新山、峇株巴辖、新文龙三间24小时实体分店，提供遗体接送、守灵、火化或土葬安排。查看服务范围、分店地址和电话。', 'Funeral services throughout Johor from three 24-hour branches in Batu Pahat, Johor Bahru and Senggarang. View coverage, addresses and contact numbers.')}
   schema={branches.map((b) => branchSchema(b, Astro.site!))}>
   <PageHead crumbs={[{ href: `${pre}/`, label: t('首页', 'Home') }, { href: `${pre}/branches/`, label: t('分店', 'Branches') }]}
-    title={t('三间分店，', 'Three branches,')} grey={t('都是 24 小时。', 'all open 24 hours.')} />
+    title={t('柔佛殡仪服务范围，', 'Funeral service areas in Johor,')} grey={t('三间分店24小时服务。', 'three branches open 24 hours.')} />
   <section class="section" style="padding-top:48px">
     <div class="wrap branch-grid">
       {branches.map((b, i) => (
@@ -27,4 +27,32 @@ const t = tr(lang); const pre = pfx(lang);
       ))}
     </div>
   </section>
+  <section class="section" aria-labelledby="coverage-title">
+    <div class="wrap">
+      <div class="section-head"><h2 class="h2" id="coverage-title">{t('柔佛全州殡仪服务范围','Funeral services across Johor')}</h2></div>
+      <p class="body">{t('祥鹤承接柔佛全州丧礼，设有新山、峇株巴辖和新文龙三间实体分店。无论家属住在哪一区，都可先联系我们确认遗体接送、灵堂、法事、火化或土葬安排。接送时间及费用视实际地点和安排而定。','Seong Hoe serves families throughout Johor from three physical branches in Johor Bahru, Batu Pahat and Senggarang. Contact us with your location to arrange a transfer, wake, rites, cremation or burial. Availability, travel time and transport fees depend on the location and arrangements.')}</p>
+      <div class="coverage-grid">
+        <article><h3 class="h3">{t('新山及西部地区','Johor Bahru and nearby areas')}</h3>
+          <p class="body">{t('新山（JB）、士古来（Skudai）、振林山（Gelang Patah）、依斯干达公主城（Iskandar Puteri / Nusajaya）。新山分店位于 SILC，可协助家属确认守灵地点、灵堂档期及火化或安葬安排。','JB, Skudai, Gelang Patah and Iskandar Puteri (Nusajaya). Our SILC branch can help confirm a wake venue, hall availability and cremation or burial arrangements.')}</p>
+          <p><a class="link" href={`${pre}/branches/johor-bahru/`}>{t('新山分店与24小时专线','JB branch and 24-hour hotline')}<Icon name="arrow"/></a></p>
+          <p><a class="link" href={`${pre}/johor-bahru/funeral-parlours/`}>{t('新山、士古来及振林山殡仪馆指南','JB and Skudai funeral parlour guide')}<Icon name="arrow"/></a></p>
+        </article>
+        <article><h3 class="h3">{t('峇株巴辖与新文龙','Batu Pahat and Senggarang')}</h3>
+          <p class="body">{t('峇株巴辖（Batu Pahat）、新文龙（Senggarang）、龙引、亚依淡一带，可联系总店或新文龙分店，确认遗体接送、寿板、住家守灵或殡仪馆安排。','Batu Pahat, Senggarang, Yong Peng, Ayer Hitam, Parit Sulong and Parit Raja. Contact the headquarters or Senggarang branch for transfers, caskets, home wakes and funeral parlours.')}</p>
+          <p><a class="link" href={`${pre}/branches/batu-pahat/`}>{t('峇株巴辖总店','Batu Pahat HQ')}<Icon name="arrow"/></a></p>
+          <p><a class="link" href={`${pre}/branches/senggarang/`}>{t('新文龙分店','Senggarang branch')}<Icon name="arrow"/></a></p>
+        </article>
+        <article><h3 class="h3">{t('柔佛其他县市','Other Johor districts')}</h3>
+          <p class="body">{t('麻坡（Muar）、居銮（Kluang）、古来（Kulai）、笨珍（Pontian）、昔加末（Segamat）、东甲（Tangkak）、哥打丁宜（Kota Tinggi）及丰盛港（Mersing），祥鹤也可承接丧礼。请告知家属所在地、希望举行告别仪式的地点及信仰，我们会安排负责分店并确认接送费用。','Muar, Kluang, Kulai, Pontian, Segamat, Tangkak, Kota Tinggi and Mersing are also served. Tell us where your loved one is, where you wish to hold the wake, and the preferred rites. We will confirm the responsible branch and transport costs.')}</p>
+          <p><a class="link" href={`${pre}/contact/`}>{t('联系祥鹤确认地区安排','Contact us for local arrangements')}<Icon name="arrow"/></a></p>
+          <p><a class="link" href={`${pre}/funeral-packages/`}>{t('查看殡葬配套与价格','View funeral packages and prices')}<Icon name="arrow"/></a></p>
+        </article>
+      </div>
+    </div>
+  </section>
 </Base>
+<style>
+.coverage-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
+.coverage-grid article{border-top:1px solid #d8c8ba;padding-top:20px}.coverage-grid p{margin-top:12px}
+@media(max-width:800px){.coverage-grid{grid-template-columns:1fr}}
+</style>

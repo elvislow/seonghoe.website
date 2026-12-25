@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Icon from '../components/Icon.astro';
+import { branches, waLink, type Lang } from '../data/site';
+import { funeralStartingPrices } from '../data/services';
+import { tr, pfx, altPath } from '../lib';
+
+const { lang } = Astro.props as { lang: Lang };
+const t = tr(lang); const pre = pfx(lang);
+const path = `${pre}/funeral-packages/`;
+const title = t('柔佛殡葬配套与价格｜火化、标准丧礼费用｜祥鹤殡仪', 'Funeral Packages & Prices Johor | Cremation & Funeral Cost | Seong Hoe');
+const description = t('了解柔佛祥鹤殡仪直接火化配套起价、标准丧礼逐项报价及影响收费的项目。新山、峇株巴辖及新文龙24小时咨询。', 'See Seong Hoe direct cremation starting price and request a standard funeral package quote in Johor. Contact our Batu Pahat, Johor Bahru or Senggarang branch 24/7.');
+const packages = [
+  { title: t('直接火化配套', 'Direct cremation package'), price: funeralStartingPrices.directCremation, detail: t('希望以较简洁方式安排火化的家属可先咨询。请确认遗体接送、棺木、火化场及骨灰领取安排是否包括在报价内。', 'For families who prefer a simpler cremation arrangement. Ask whether the quote includes transfer, casket, crematorium fees and collection of ashes.'), link: 'cremation' },
+  { title: t('标准丧礼配套', 'Standard funeral package'), price: null, detail: t('适合希望安排守灵及告别仪式的家属。逐项确认灵堂、守灵天数、棺木、法事、出殡、火化或土葬的费用。', 'For families planning a wake and farewell ceremony. Review the venue, number of nights, casket, rites, procession and cremation or burial charges individually.'), link: 'funeral-planning' },
+];
+const quoteFactors = [
+  t('地点及遗体接送距离', 'Location and transfer distance'),
+  t('守灵天数、灵堂或住家布置', 'Wake duration and venue or home setup'),
+  t('棺木选择、宗教仪式和法事', 'Casket choice, religious rites and ceremonies'),
+  t('火化场、土葬、墓地或骨灰安置费用', 'Crematorium, burial plot or ash placement fees'),
+  t('额外车辆、鲜花、帐篷等按需项目', 'Optional vehicles, flowers, tents and other arrangements'),
+];
+const schema = { '@context': 'https://schema.org', '@type': 'WebPage', name: title, description, url: new URL(path, Astro.site!).href, inLanguage: lang === 'zh' ? 'zh-Hans-MY' : 'en-MY', publisher: { '@id': new URL('/#org', Astro.site!).href } };
+---
+<Base lang={lang} active="services" title={title} description={description} alt={altPath(lang, '/funeral-packages/')} schema={[schema]}>
+  <PageHead crumbs={[{ href: `${pre}/`, label: t('首页', 'Home') }, {href: `${pre}/services/`, label: t('服务','Services')}, {href: path, label: t('配套与价格', 'Packages & prices')}]}
+    title={t('柔佛殡葬配套与价格，', 'Funeral packages in Johor,')} grey={t('先了解，再决定。', 'understand the costs first.')} lead={t('家属可以先了解起价，按实际需要选择服务。我们会说明每个项目及费用。', 'Understand the starting prices, choose the services your family needs, and request an itemised quote.')} />
+  <section class="section" style="padding-top:24px">
+    <div class="wrap">
+      <div class="package-grid">
+        {packages.map(p => <article class="package-card">
+          <h2 class="h3">{p.title}</h2>
+          <p class="package-price">{p.price ? <>{p.price} <span>{t("起", "onwards")}</span></> : t("按需报价", "Request a quote")}</p>
+          <p class="body">{p.detail}</p>
+          <a class="link" href={`${pre}/services/${p.link}/`}>{t('了解服务详情','Explore the service')}<Icon name="arrow" /></a>
+        </article>)}
+      </div>
+      <p class="body" style="margin-top:20px">{t('直接火化为目前参考起价；标准丧礼按家属需求逐项报价。适用分店、服务地点、接送费用及包含项目须按家属的安排确认，最终以逐项报价为准。', 'The direct cremation starting price is current; standard funerals require an itemised quote. Confirm applicable branch, location, transfer costs and inclusions with Seong Hoe. The final cost is based on your itemised quotation.')}</p>
+      <div class="package-section">
+        <h2 class="h2">{t('丧礼费用取决于什么？','What affects the cost of a funeral?')}</h2>
+        <ul class="svc-list">{quoteFactors.map(f => <li><Icon name="check" size={18}/>{f}</li>)}</ul>
+      </div>
+      <div class="package-section">
+        <h2 class="h2">{t('柔佛各地区如何咨询配套？','Ask about funeral packages in your area')}</h2>
+        <p class="body">{t('新山市区、士古来、振林山及依斯干达公主城可先联系新山分店。峇株巴辖和新文龙周边可联系当地分店。祥鹤也承接柔佛其他地区的丧礼，包括麻坡、居銮、古来、笨珍、昔加末、东甲、哥打丁宜及丰盛港。请提供地点以确认接送时间和费用。', 'For Johor Bahru, Skudai, Gelang Patah and Iskandar Puteri, contact our JB branch. For Batu Pahat and Senggarang, contact the local branch. We also serve other Johor districts, including Muar, Kluang, Kulai, Pontian, Segamat, Tangkak, Kota Tinggi and Mersing. Provide your location to confirm pickup availability, time and transport fees.')}</p>
+        {branches.map(b => <p class="body"><a class="link" href={`${pre}/branches/${b.slug}/`}>{b.area[lang]}</a> · <a href={`tel:${b.phone}`}>{b.phoneDisplay}</a></p>)}
+      </div>
+      <p style="margin-top:20px"><a class="link" href={`${pre}/branches/`}>{t("柔佛全州服务范围与各分店", "Johor-wide service areas and branches")}<Icon name="arrow"/></a></p>
+      <div class="cta-band" style="margin-top:36px">
+        <h2>{t('索取逐项报价','Request an itemised quote')}</h2>
+        <div><p>{t('告诉我们所在地区、守灵地点、信仰及希望火化或土葬的安排。', 'Tell us your location, wake venue, preferred rites and whether you wish to arrange cremation or burial.')}</p>
+        <a class="btn btn--dark" href={waLink(lang)}>WhatsApp {t('咨询','us')}<span class="disc"><Icon name="arrow"/></span></a></div>
+      </div>
+      <p style="margin-top:20px"><a class="link" href={`${pre}/faq/`}>{t('查看其他丧礼常见问题','Other funeral FAQs')}<Icon name="arrow"/></a></p>
+    </div>
+  </section>
+</Base>
+<style>
+.package-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.package-card{border:1px solid #d8c8ba;padding:clamp(20px,4vw,36px);border-radius:16px}
+.package-price{font-size:clamp(28px,5vw,46px);line-height:1.2;margin:18px 0;font-weight:600}
+.package-price span{font-size:16px;font-weight:400}
+.package-card .link{margin-top:20px}
+.package-section{margin-top:42px}
+.package-section .body{margin-top:14px}
+.package-section .svc-list{margin-top:18px}
+@media(max-width:680px){.package-grid{grid-template-columns:1fr}}
+</style>

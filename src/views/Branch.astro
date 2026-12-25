@@ -10,7 +10,6 @@ import { localGuides } from '../data/local';
 import { areaPages } from '../data/areas';
 const { lang, branch: b } = Astro.props as { lang: Lang; branch: Branch };
 const t = tr(lang); const pre = pfx(lang); const area = b.area[lang];
-const Y = new Date().getFullYear();
 const g = localGuides[b.slug]?.[lang];
 const isJohorBahru = b.slug === 'johor-bahru';
 const areaPath = `${pre}/${b.slug}`;
@@ -19,10 +18,10 @@ const faqSchema = g ? { '@context': 'https://schema.org', '@type': 'FAQPage', ma
 ---
 <Base lang={lang} image={b.photo} active="branches" alt={altPath(lang, `/branches/${b.slug}/`)}
   phone={isJohorBahru ? b.phone : undefined} waHref={isJohorBahru ? whatsapp : undefined}
-  title={isJohorBahru ? t('新山殡仪服务｜24 小时殡葬一条龙｜祥鹤殡仪', 'Funeral Service Johor Bahru | 24-Hour Cremation & Burial | Seong Hoe JB') : b.isHQ ? t('峇株巴辖殡仪服务｜殡葬一条龙、火化、土葬 24 小时｜祥鹤总店', 'Funeral Service Batu Pahat | 24-Hour Cremation & Burial | Seong Hoe HQ') : t(`${area}殡仪服务 ${Y}｜24 小时殡葬一条龙｜祥鹤${b.name.zh}`, `${area} Funeral Home ${Y} | Funeral Service, Cremation & Burial | Seong Hoe`)}
+  title={isJohorBahru ? t('新山殡仪服务｜24 小时殡葬一条龙｜祥鹤殡仪', 'Funeral Service Johor Bahru | 24-Hour Cremation & Burial | Seong Hoe JB') : b.isHQ ? t('峇株巴辖殡仪服务｜殡葬一条龙、火化、土葬 24 小时｜祥鹤总店', 'Funeral Service Batu Pahat | 24-Hour Cremation & Burial | Seong Hoe HQ') : t(`${area}殡仪服务｜24 小时殡葬一条龙｜祥鹤${b.name.zh}`, `${area} Funeral Home | Funeral Service, Cremation & Burial | Seong Hoe`)}
   description={isJohorBahru ? t(
     '祥鹤新山分店提供 24 小时接遗体、华人丧礼、灵堂布置、出殡、火化和土葬。位于依斯干达公主城 SILC，服务新山市区、士古来与振林山。新山专线 013-288 3883。',
-    'Seong Hoe provides 24-hour funeral services in Johor Bahru, including Chinese funeral arrangements, wake setup, cremation and burial. Call the Iskandar Puteri branch at +60 13-288 3883.',
+    'Seong Hoe provides 24-hour funeral services in Johor Bahru, including Chinese funeral arrangements, wake setup, cremation and burial. Serving Johor Bahru, Skudai, Gelang Patah and Iskandar Puteri. Call +60 13-288 3883.',
   ) : b.isHQ ? t(
     '祥鹤峇株巴辖总店位于 Taman Dagang，24 小时热线 016-777 3883。可安排接遗体、灵堂、华人丧礼、火化和土葬。先确认场地和逐项费用，再决定怎么安排。',
     'Seong Hoe’s Batu Pahat funeral home is at 13, Jalan Zamrud, Taman Dagang. Call +60 16-777 3883 any time for transfers, wake arrangements, cremation or burial.',
@@ -99,6 +98,11 @@ const faqSchema = g ? { '@context': 'https://schema.org', '@type': 'FAQPage', ma
               </div>
             </div>
           )}
+          <div class="svc-sec" data-reveal>
+            <h2 class="h3">{t(`${area}丧礼配套与费用`, `Funeral packages and costs in ${area}`)}</h2>
+            <p class="body">{t("可参阅祥鹤公布的直接火化起价，标准丧礼配套按需求逐项报价。实际费用和可安排的项目，须由分店按家属的地点、仪式及守灵天数确认。", "See our direct cremation starting price and request an itemised quote for standard funeral packages. Ask the branch to confirm availability, inclusions and an itemised quote for your location and arrangements.")}</p>
+            <a class="link" href={`${pre}/funeral-packages/`}>{t("查看丧礼配套与价格", "View funeral packages and prices")}<Icon name="arrow" /></a>
+          </div>
           <div class="svc-sec" data-reveal>
             <h2 class="h3">{t(`${area}常见问题`, `Common questions in ${area}`)}</h2>
             <div class="acc" data-acc style="margin-top:12px">
