@@ -117,7 +117,7 @@ export const jbPages: AreaPage[] = [
     icon: 'pin',
     photo: '/img/work-altar.webp',
     zh: {
-      title: '新山殡仪馆、灵堂怎么选？绵裕亭、士古来｜祥鹤新山',
+      title: '新山殡仪馆指南｜中华公会绵裕亭、士古来、振林山｜祥鹤',
       desc: '新山（Johor Bahru）守灵可以在哪里？绵裕亭冷气殡仪馆、士古来富贵纪念馆，还是在家搭棚？地点、设施和要先确认的事，一页讲清楚。祥鹤新山 24 小时，☎ 013-288 3883',
       h1: '新山殡仪馆、灵堂怎么选，',
       grey: '先看亲友怎么来。',
@@ -127,6 +127,9 @@ export const jbPages: AreaPage[] = [
           ['新山中华公会绵裕亭冷气殡仪馆', '由新山中华公会管理，2019 年启用。两层楼，有 4 个冷气礼厅，礼厅有隔音，门口和厅里有屏幕可以放往生者的照片。楼上有客房，外地回来的亲戚可以过夜，楼下有花店和咖啡座。祥鹤新山最常帮家属安排在这里。'],
           ['富贵纪念馆（士古来）Nirvana Memorial Center Skudai', '在 Jalan Skudai – Gelang Patah，往依斯干达公主城、士古来和振林山都方便。亲友多住在新山西边的，可以考虑这里。'],
           ['在家里搭棚', '住有地房屋的，可以在家门口搭帐篷设灵堂，邻居亲戚来往方便。帐篷、桌椅、灯我们都可以安排。'],
+        ] },
+        { h: '新山中华公会殡仪馆与振林山中华山庄', p: [
+          '家属寻找新山中华公会殡仪馆或振林山中华殡仪馆时，先确认是要守灵的礼厅、火化场、墓园还是骨灰安置地点。绵裕亭殡仪馆位于 Jalan Ulu Air Molek 一带，振林山中华山庄则是墓园及骨灰安置地点。请不要只凭名称出发，祥鹤新山可协助向场地方确认礼厅、地址、档期与费用。',
         ] },
         { h: '选灵堂之前，先问这几件事', p: [
           '亲友大多从哪里来？会来多少人？要守几晚？要不要让外地亲戚过夜？出殡后去哪个火化场或墓地？',
@@ -145,7 +148,7 @@ export const jbPages: AreaPage[] = [
       ],
     },
     en: {
-      title: 'Funeral Parlours in Johor Bahru: Where to Hold the Wake | Seong Hoe JB',
+      title: 'Funeral Parlours Johor Bahru & Skudai | Wake Venues | Seong Hoe',
       desc: 'Where can you hold a wake in Johor Bahru? The Mian Yu Ting air-conditioned funeral parlour, Nirvana Memorial Center in Skudai, or at home. Locations, facilities and what to check first. Seong Hoe JB, 24/7: +60 13-288 3883.',
       h1: 'Funeral parlours in Johor Bahru,',
       grey: 'choosing where to hold the wake.',
@@ -155,6 +158,9 @@ export const jbPages: AreaPage[] = [
           ['Mian Yu Ting air-conditioned funeral parlour (绵裕亭冷气殡仪馆)', 'Run by the Johor Bahru Tiong Hua Association and opened in 2019. A two-storey building with four air-conditioned, soundproofed halls and screens at the entrance and inside for the portrait of your loved one. Upstairs rooms let relatives from out of town stay overnight, and there is a florist and a café downstairs. This is where Seong Hoe JB most often arranges wakes.'],
           ['Nirvana Memorial Center Skudai (富贵纪念馆士古来)', 'On Jalan Skudai – Gelang Patah, convenient for Iskandar Puteri, Skudai and Gelang Patah. A good option if most relatives live on the west side of JB.'],
           ['At home', 'Families in landed homes can hold the wake under a tent at the front of the house. We arrange the tent, tables, chairs and lights.'],
+        ] },
+        { h: 'Tiong Hua funeral parlour and Gelang Patah memorial park', p: [
+          'When looking for a Tiong Hua funeral parlour in JB or Gelang Patah, first confirm whether the family needs a wake hall, crematorium, cemetery or columbarium. Mian Yu Ting funeral parlour is near Jalan Ulu Air Molek, while Tiong Hua Memorial Park near Gelang Patah provides burial and columbarium facilities. Ask Seong Hoe JB to confirm the correct venue, address, dates and fees with its operator.',
         ] },
         { h: 'Questions to ask before choosing', p: [
           'Where are most relatives coming from? How many will come? How many nights? Will anyone need to stay overnight? Which crematorium or cemetery comes after?',
