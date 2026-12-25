@@ -172,7 +172,7 @@ const intro=t(row[5],row[6]);
 const msg=t('您好，我想咨询'+heading+'。接送地点：　守灵地点：　预计日期：','Please advise on '+heading+'. Pickup location:   Wake venue:   Preferred date: ');
 ---
 <Base lang={lang} title={heading+t(' | 祥鹤殡仪',' | Seong Hoe Funeral Service')} description={intro} alt={altPath(lang,path)} active={local?'branches':'services'} schema={[{'@context':'https://schema.org','@type':'Service',name:heading,description:intro,areaServed:{'@type':'Place',name:local?row[2]+', Johor, Malaysia':'Johor, Malaysia'},provider:{'@type':'Organization',name:'Seong Hoe Funeral Service'}}]}>
-  <PageHead crumbs={[{href:pre+'/',label:t('首页','Home')},{href:parent,label},{label:heading}]} title={heading} grey="" lead={t('祥鹤承接柔佛全州丧礼。接送费按地点确认，配套及价格以负责分店报价为准。','Seong Hoe serves all of Johor. Transfer fees depend on location. Confirm packages and prices with the handling branch.')} />
+  <PageHead crumbs={[{href:pre+'/',label:t('首页','Home')},{href:parent,label},{href:pre+path,label:heading}]} title={heading} grey="" lead={t('祥鹤承接柔佛全州丧礼。接送费按地点确认，配套及价格以负责分店报价为准。','Seong Hoe serves all of Johor. Transfer fees depend on location. Confirm packages and prices with the handling branch.')} />
   <section class="section" style="padding-top:28px">
     <div class="wrap">
       <h2 class="h2">{t(row[3],row[4])}</h2>
