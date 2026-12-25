@@ -10,10 +10,10 @@ const { lang } = Astro.props as { lang: Lang };
 const t = tr(lang); const pre = pfx(lang);
 const path = `${pre}/funeral-packages/`;
 const title = t('柔佛殡葬配套与价格｜火化、标准丧礼费用｜祥鹤殡仪', 'Funeral Packages & Prices Johor | Cremation & Funeral Cost | Seong Hoe');
-const description = t('了解柔佛祥鹤殡仪直接火化及标准丧礼配套的起价、影响收费的项目与逐项报价方式。新山、峇株巴辖及新文龙24小时咨询。', 'Compare Seong Hoe funeral package starting prices, cremation costs and quote factors in Johor. Contact our Batu Pahat, Johor Bahru or Senggarang branch 24/7.');
+const description = t('了解柔佛祥鹤殡仪直接火化配套起价、标准丧礼逐项报价及影响收费的项目。新山、峇株巴辖及新文龙24小时咨询。', 'See Seong Hoe direct cremation starting price and request a standard funeral package quote in Johor. Contact our Batu Pahat, Johor Bahru or Senggarang branch 24/7.');
 const packages = [
   { title: t('直接火化配套', 'Direct cremation package'), price: funeralStartingPrices.directCremation, detail: t('希望以较简洁方式安排火化的家属可先咨询。请确认遗体接送、棺木、火化场及骨灰领取安排是否包括在报价内。', 'For families who prefer a simpler cremation arrangement. Ask whether the quote includes transfer, casket, crematorium fees and collection of ashes.'), link: 'cremation' },
-  { title: t('标准丧礼配套', 'Standard funeral package'), price: funeralStartingPrices.standard, detail: t('适合希望安排守灵及告别仪式的家属。逐项确认灵堂、守灵天数、棺木、法事、出殡、火化或土葬的费用。', 'For families planning a wake and farewell ceremony. Review the venue, number of nights, casket, rites, procession and cremation or burial charges individually.'), link: 'funeral-planning' },
+  { title: t('标准丧礼配套', 'Standard funeral package'), price: null, detail: t('适合希望安排守灵及告别仪式的家属。逐项确认灵堂、守灵天数、棺木、法事、出殡、火化或土葬的费用。', 'For families planning a wake and farewell ceremony. Review the venue, number of nights, casket, rites, procession and cremation or burial charges individually.'), link: 'funeral-planning' },
 ];
 const quoteFactors = [
   t('地点及遗体接送距离', 'Location and transfer distance'),
@@ -32,12 +32,12 @@ const schema = { '@context': 'https://schema.org', '@type': 'WebPage', name: tit
       <div class="package-grid">
         {packages.map(p => <article class="package-card">
           <h2 class="h3">{p.title}</h2>
-          <p class="package-price">{p.price} <span>{t('起', 'onwards')}</span></p>
+          <p class="package-price">{p.price ? <>{p.price} <span>{t("起", "onwards")}</span></> : t("按需报价", "Request a quote")}</p>
           <p class="body">{p.detail}</p>
           <a class="link" href={`${pre}/services/${p.link}/`}>{t('了解服务详情','Explore the service')}<Icon name="arrow" /></a>
         </article>)}
       </div>
-      <p class="body" style="margin-top:20px">{t('以上为目前配套参考起价。适用分店、服务地点、接送费用及包含项目须按家属的安排确认，最终以逐项报价为准。', 'These starting prices are current. Confirm applicable branch, location, transfer costs and inclusions with Seong Hoe. The final cost is based on your itemised quotation.')}</p>
+      <p class="body" style="margin-top:20px">{t('直接火化为目前参考起价；标准丧礼按家属需求逐项报价。适用分店、服务地点、接送费用及包含项目须按家属的安排确认，最终以逐项报价为准。', 'The direct cremation starting price is current; standard funerals require an itemised quote. Confirm applicable branch, location, transfer costs and inclusions with Seong Hoe. The final cost is based on your itemised quotation.')}</p>
       <div class="package-section">
         <h2 class="h2">{t('丧礼费用取决于什么？','What affects the cost of a funeral?')}</h2>
         <ul class="svc-list">{quoteFactors.map(f => <li><Icon name="check" size={18}/>{f}</li>)}</ul>
