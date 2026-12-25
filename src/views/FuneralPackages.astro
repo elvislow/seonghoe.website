@@ -37,16 +37,17 @@ const schema = { '@context': 'https://schema.org', '@type': 'WebPage', name: tit
           <a class="link" href={`${pre}/services/${p.link}/`}>{t('了解服务详情','Explore the service')}<Icon name="arrow" /></a>
         </article>)}
       </div>
-      <p class="body" style="margin-top:20px">{t('以上为网站公布的参考起价。各配套的适用分店、服务范围及包含项目须由祥鹤按家属的地点与安排确认，最终以逐项报价为准。', 'These are the published starting prices. Confirm availability by branch, location and inclusions with Seong Hoe. The final cost is based on your itemised quotation.')}</p>
+      <p class="body" style="margin-top:20px">{t('以上为目前配套参考起价。适用分店、服务地点、接送费用及包含项目须按家属的安排确认，最终以逐项报价为准。', 'These starting prices are current. Confirm applicable branch, location, transfer costs and inclusions with Seong Hoe. The final cost is based on your itemised quotation.')}</p>
       <div class="package-section">
         <h2 class="h2">{t('丧礼费用取决于什么？','What affects the cost of a funeral?')}</h2>
         <ul class="svc-list">{quoteFactors.map(f => <li><Icon name="check" size={18}/>{f}</li>)}</ul>
       </div>
       <div class="package-section">
         <h2 class="h2">{t('柔佛各地区如何咨询配套？','Ask about funeral packages in your area')}</h2>
-        <p class="body">{t('新山市区、士古来、振林山及依斯干达公主城可先联系新山分店。峇株巴辖和新文龙周边可联系当地分店。若在麻坡、居銮、古来、笨珍等其他柔佛地区，请提供地点以确认接送范围、时间和费用。', 'For Johor Bahru, Skudai, Gelang Patah and Iskandar Puteri, contact our JB branch. For Batu Pahat and Senggarang, contact the local branch. Families in other Johor districts, including Muar, Kluang, Kulai and Pontian, can ask us to confirm pickup coverage, availability and travel charges.')}</p>
+        <p class="body">{t('新山市区、士古来、振林山及依斯干达公主城可先联系新山分店。峇株巴辖和新文龙周边可联系当地分店。祥鹤也承接柔佛其他地区的丧礼，包括麻坡、居銮、古来、笨珍、昔加末、东甲、哥打丁宜及丰盛港。请提供地点以确认接送时间和费用。', 'For Johor Bahru, Skudai, Gelang Patah and Iskandar Puteri, contact our JB branch. For Batu Pahat and Senggarang, contact the local branch. We also serve other Johor districts, including Muar, Kluang, Kulai, Pontian, Segamat, Tangkak, Kota Tinggi and Mersing. Provide your location to confirm pickup availability, time and transport fees.')}</p>
         {branches.map(b => <p class="body"><a class="link" href={`${pre}/branches/${b.slug}/`}>{b.area[lang]}</a> · <a href={`tel:${b.phone}`}>{b.phoneDisplay}</a></p>)}
       </div>
+      <p style="margin-top:20px"><a class="link" href={`${pre}/branches/`}>{t("柔佛全州服务范围与各分店", "Johor-wide service areas and branches")}<Icon name="arrow"/></a></p>
       <div class="cta-band" style="margin-top:36px">
         <h2>{t('索取逐项报价','Request an itemised quote')}</h2>
         <div><p>{t('告诉我们所在地区、守灵地点、信仰及希望火化或土葬的安排。', 'Tell us your location, wake venue, preferred rites and whether you wish to arrange cremation or burial.')}</p>
