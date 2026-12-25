@@ -1,0 +1,190 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import {waLink} from '../data/site';
+import {pfx,altPath} from '../lib';
+
+export function getStaticPaths(){
+  const rows=[
+  [
+    "muar",
+    "麻坡",
+    "Muar",
+    "巴莪火化与守灵地点",
+    "Wake venue and cremation in Pagoh",
+    "若考虑巴莪的仙境山庄火化馆，请把守灵地址和家属希望抵达的时间分开告诉我们。先核实火化档期，再决定麻坡灵堂的出殡时间。",
+    "If you are considering Fairy Park in Pagoh, share the wake address and preferred arrival time separately. Confirm the cremation slot before setting the departure time from Muar.",
+    "services/cremation"
+  ],
+  [
+    "kluang",
+    "居銮",
+    "Kluang",
+    "住家搭棚前的准备",
+    "Planning a home wake",
+    "若在居銮住家守灵，请说明门前可用空间、预计人数和雨天遮蔽情况。家里可先拍一张不含人物的场地照片，方便比较搭棚和租厅两种安排。",
+    "For a home wake in Kluang, describe the space outside, expected attendance and shelter from rain. A photo of the empty space helps compare a tent setup with hiring a hall.",
+    "services/funeral-planning"
+  ],
+  [
+    "kulai",
+    "古来",
+    "Kulai",
+    "古来接送与士乃家属会合",
+    "Coordinating Kulai and Senai",
+    "家属分住古来和士乃时，可指定一位联络人确认接送地址，另一位负责通知亲友守灵地址。若计划到新山举行告别式，请先问清跨区车辆费用。",
+    "When relatives live in Kulai and Senai, choose one contact for the transfer and another to share the wake address. If the farewell is in JB, ask for a separate transport quote.",
+    "branches/johor-bahru"
+  ],
+  [
+    "pontian",
+    "笨珍",
+    "Pontian",
+    "分开核对守灵与安葬地点",
+    "Confirming the burial destination",
+    "在笨珍守灵、另一区安葬时，请先向墓园确认入口、墓区和允许抵达的时段。把这三项交给治丧人员，便于协调灵车和亲友车队。",
+    "If the wake is in Pontian and burial is elsewhere, ask the cemetery for its entrance, plot section and arrival window. Share these details so the hearse and family cars can be coordinated.",
+    "services/burial"
+  ],
+  [
+    "segamat",
+    "昔加末",
+    "Segamat",
+    "等候外地亲友的守灵安排",
+    "Allowing time for relatives to travel",
+    "若亲友需要赶回昔加末，请先列出最早能到场的时间。可请团队比较不同守灵晚数的场租、布置与仪式费用，再确定告别时段。",
+    "For relatives returning to Segamat, note the earliest time they can attend. Compare hall hire, setup and ceremony costs for different wake durations before fixing the farewell.",
+    "services/funeral-planning"
+  ],
+  [
+    "tangkak",
+    "东甲",
+    "Tangkak",
+    "法事与家族习俗",
+    "Planning rites with elders",
+    "东甲家属安排法事时，可以先确认长辈惯用的方言、希望保留的仪式和主礼人。若已联系宗教团体，先对照双方负责的项目，避免重复安排。",
+    "For rites in Tangkak, tell us the preferred dialect, family traditions and officiant. If a religious group is already involved, compare responsibilities to avoid booking the same arrangements twice.",
+    "services/funeral-rites"
+  ],
+  [
+    "kota-tinggi",
+    "哥打丁宜",
+    "Kota Tinggi",
+    "接送地点与费用确认",
+    "Confirming collection details",
+    "请提供哥打丁宜具体的镇区、接送入口和现场联络人。若守灵和火化在不同地点，请在报价上分别列明接送、出殡和家属用车。",
+    "Provide the town or village in Kota Tinggi, the collection entrance and an on-site contact. If the wake and cremation are in different places, ask for separate transfer, hearse and family vehicle charges.",
+    "services/funeral-planning"
+  ],
+  [
+    "mersing",
+    "丰盛港",
+    "Mersing",
+    "跨区火化与领取骨灰",
+    "Cremation and collecting ashes",
+    "如从丰盛港跨区火化，先问清火化场确认时间、何时可领取骨灰及由哪位家属领取。若需再次往返，先确认交通费是否另计。",
+    "For cremation outside Mersing, confirm the slot, when ashes can be collected and who will collect them. Ask whether a second trip would add travel costs.",
+    "services/cremation"
+  ],
+  [
+    "skudai",
+    "士古来",
+    "Skudai",
+    "比较灵堂及住家守灵",
+    "Comparing wake venues",
+    "在士古来选灵堂时，可比较 Jalan Skudai–Gelang Patah 一带的礼厅与住家搭棚。请先核对厅号、可用晚数、停车及场地方提供的设施。",
+    "Compare halls along Jalan Skudai–Gelang Patah with a home wake in Skudai. Check the hall number, nights available, parking and which facilities are included.",
+    "johor-bahru/funeral-parlours"
+  ],
+  [
+    "gelang-patah",
+    "振林山",
+    "Gelang Patah",
+    "中华山庄与告别礼厅",
+    "Memorial park and wake hall",
+    "振林山中华山庄有墓园和骨灰安置设施。若守灵在新山绵裕亭，请给亲友分别发送守灵礼厅与安葬地点，避免走错。",
+    "Tiong Hua Memorial Park near Gelang Patah has burial and columbarium facilities. If the wake is at Mian Yu Ting in JB, share separate directions for the wake and final resting place.",
+    "johor-bahru/funeral-parlours"
+  ],
+  [
+    "iskandar-puteri",
+    "依斯干达公主城",
+    "Iskandar Puteri",
+    "前往 SILC 展示厅",
+    "Visiting the SILC showroom",
+    "祥鹤新山分店位于依斯干达公主城（Nusajaya）SILC。家属若想看寿板实物，请先致电预约，并说明火化或土葬意向，方便比较款式与费用。",
+    "Our JB branch is in SILC, Iskandar Puteri (Nusajaya). Call ahead to visit the casket showroom and mention whether you plan cremation or burial so the family can compare options and prices.",
+    "johor-bahru/caskets"
+  ],
+  [
+    "catholic-funeral",
+    "天主教丧礼",
+    "Catholic Funerals",
+    "如何协调堂区与出殡时间",
+    "Coordinating with the parish",
+    "先联系所属堂区，确认神父、追思祈祷及殡葬弥撒的安排。把教堂地址、可抵达时段和安葬或火化地点交给团队，再倒推灵车出发时间。",
+    "Ask the parish about priest availability, vigil prayers and the funeral Mass. Share the church address, arrival window and burial or cremation venue so the team can plan the hearse departure.",
+    "services/funeral-rites"
+  ],
+  [
+    "non-religious-funeral",
+    "无宗教告别式",
+    "Non-Religious Funerals",
+    "家属如何安排追思流程",
+    "Planning a personal farewell",
+    "可以用默哀、亲友致辞和献花安排告别。先选一位主持人，排好发言顺序，确认礼厅有无投影和音响，再决定是否需要另租设备。",
+    "A moment of silence, tributes and flowers can form the farewell. Choose a host and speakers, then check whether the hall provides a projector and microphones before hiring equipment.",
+    "services/funeral-mc"
+  ],
+  [
+    "funeral-transfer",
+    "遗体接送",
+    "Funeral Transfers",
+    "跨区接送如何估价",
+    "Getting a transfer estimate",
+    "请说明接送起点、目的地、预计时间，以及现场是否需要上下楼。医院到灵堂和灵堂到火化场通常是两段行程，询价时请逐段核对车辆与收费。",
+    "Provide the pickup point, destination, timing and any stair access. Ask for an itemised estimate for each journey, including the transfer to the wake and the hearse to the crematorium.",
+    "services/funeral-planning"
+  ],
+  [
+    "ash-placement",
+    "骨灰安置",
+    "Ash Placement",
+    "火化后如何安排骨灰入塔",
+    "Arranging placement after cremation",
+    "先向骨灰阁确认格位尺寸、开放时段和所需文件，再选骨灰瓮。若入塔日期较迟，请先确认由谁领取、如何暂存，以及刻字和安置费用是否另计。",
+    "Check niche dimensions, appointment times and required documents with the columbarium before choosing an urn. If placement is later, agree on collection and temporary storage and ask about engraving and placement fees.",
+    "services/cremation"
+  ]
+];
+  return rows.flatMap((row,i)=>['zh','en'].map(lang=>{
+    const path='/'+(i<11?'locations':'guides')+'/'+row[0]+'/';
+    return {params:{guide:(lang==='en'?'en/':'')+path.slice(1,-1)},props:{row,lang,path,local:i<11}};
+  }));
+}
+const {row,lang,path,local}=Astro.props;
+const pre=pfx(lang);
+const t=(zh:string,en:string)=>lang==='en'?en:zh;
+const heading=local?t(row[1]+'殡仪服务', 'Funeral Services in '+row[2]):t('柔佛'+row[1],row[2]+' in Johor');
+const parent=pre+(local?'/branches/':'/services/');
+const label=local?t('服务地区','Service areas'):t('殡仪服务','Services');
+const intro=t(row[5],row[6]);
+const msg=t('您好，我想咨询'+heading+'。接送地点：　守灵地点：　预计日期：','Please advise on '+heading+'. Pickup location:   Wake venue:   Preferred date: ');
+---
+<Base lang={lang} title={heading+t(' | 祥鹤殡仪',' | Seong Hoe Funeral Service')} description={intro} alt={altPath(lang,path)} active={local?'branches':'services'} schema={[{'@context':'https://schema.org','@type':'Service',name:heading,description:intro,areaServed:{'@type':'Place',name:local?row[2]+', Johor, Malaysia':'Johor, Malaysia'},provider:{'@type':'Organization',name:'Seong Hoe Funeral Service'}}]}>
+  <PageHead crumbs={[{href:pre+'/',label:t('首页','Home')},{href:parent,label},{href:pre+path,label:heading}]} title={heading} grey="" lead={t('祥鹤承接柔佛全州丧礼。接送费按地点确认，配套及价格以负责分店报价为准。','Seong Hoe serves all of Johor. Transfer fees depend on location. Confirm packages and prices with the handling branch.')} />
+  <section class="section" style="padding-top:28px">
+    <div class="wrap">
+      <h2 class="h2">{t(row[3],row[4])}</h2>
+      <p class="body" style="max-width:68ch;margin:20px 0">{intro}</p>
+      <a class="link" href={pre+'/'+row[7]+'/'}>{t('查看相关服务详情','Explore related services')} →</a>
+      <h2 class="h2" style="margin-top:42px">{t('询价前请准备','Before requesting a quote')}</h2>
+      <p class="body" style="max-width:68ch;margin:20px 0">{t('请告诉我们所在地区、预计日期与仪式需求。若场地或日期未定，可先询问可选方案，并确认哪些项目需要另付费用。','Tell us your town, preferred date and ceremony needs. If the venue or date is undecided, ask about available options and any additional charges.')}</p>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:24px">
+        <a class="btn btn--dark" href={waLink(lang,msg)}>{t('WhatsApp 询价','Request a WhatsApp quote')}</a>
+        <a class="link" href={pre+'/funeral-packages/'}>{t('丧礼配套与费用','Funeral packages and prices')} →</a>
+        <a class="link" href={pre+'/branches/'}>{t('分店电话','Branch phone numbers')} →</a>
+      </div>
+    </div>
+  </section>
+</Base>

@@ -149,6 +149,17 @@ const checklist = lang === 'zh'
       <p class="lead" style="margin-top:28px">{t('需要的项目照家里的意思选，不需要的不会硬加。', 'Choose only what your family needs. We never add items you do not want.')}</p>
     </div>
   </section>
+  <section class="section" style="padding-top:12px">
+    <div class="wrap">
+      <h2 class="h2">{t('告别仪式与接送指南','Farewell and transfer guides')}</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:20px;margin-top:24px">
+        <a class="link" href={pre+'/guides/catholic-funeral/'}>{t('天主教丧礼','Catholic Funerals')} →</a>
+        <a class="link" href={pre+'/guides/non-religious-funeral/'}>{t('无宗教告别式','Non-Religious Funerals')} →</a>
+        <a class="link" href={pre+'/guides/funeral-transfer/'}>{t('遗体接送','Funeral Transfers')} →</a>
+        <a class="link" href={pre+'/guides/ash-placement/'}>{t('骨灰安置','Ash Placement')} →</a>
+      </div>
+    </div>
+  </section>
 </Base>
 <style>
   .services-first { padding-top: 24px; }
